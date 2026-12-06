@@ -42,6 +42,7 @@
     "email": "mailto:mr.malikelbialy@gmail.com",
     "knowsAbout": ["HTML", "CSS", "JavaScript", "Dart", "Flutter", "Firebase", "Supabase", "Kotlin", "Android", "Python", "Flask", "FiveM"],
     "knowsLanguage": ["ar", "en"],
+    "subjectOf": {"@type": "VideoObject", "name": "مالك البيلي، عنده 13 سنة وقدم أبلكيشن اسمه هم هم", "url": "https://www.facebook.com/iSchoolTech/videos/905256475922361/", "publisher": {"@type": "Organization", "name": "iSchool"}},
     "sameAs": ["https://github.com/malikelbialy"]
   }
 }
@@ -203,7 +204,7 @@ a{color:inherit}
       <p class="kicker">About me</p>
       <h2>Hi, I'm Malik El-Bialy</h2>
       <p class="t">You may also find me as <strong>Malik Elbialy</strong> or <strong lang="ar">مالك البيلي</strong>, and most people just call me <strong>Loka</strong>. I was born in 2012, I live between Tanta in Egypt and Riyadh in Saudi Arabia, and I build websites, Flutter apps, online stores and admin dashboards for real businesses.</p>
-      <p class="t">Shops trust me with their orders: a roastery with three branches, a butcher shop, a pipe factory, an advertising agency and a café all run on code I wrote.</p>
+      <p class="t">When I was 13, <a href="https://www.facebook.com/iSchoolTech/videos/905256475922361/">iSchool featured my cooking app <strong>Hum Hum</strong> (<span lang="ar">هم هم</span>)</a>. Shops trust me with their orders: a roastery with three branches, a butcher shop, a pipe factory, an advertising agency and a café all run on code I wrote.</p>
     </div>
   </div>
 </section>
@@ -410,6 +411,7 @@ footer a:hover{color:var(--ink)}
 {
   const gh = r => 'https://github.com/malikelbialy/' + r;
   const own = [
+    {n:"Hum Hum \u00b7 \u0647\u0645 \u0647\u0645", c:"mobile", k:"Mobile app \u00b7 featured by iSchool", d:"A cooking and recipe app I built when I was 13. iSchool featured it in June 2026 with a video about me and the app.", s:"Featured by iSchool", g:"https://www.facebook.com/iSchoolTech/videos/905256475922361/", gl:"Watch the iSchool video about Hum Hum"},
     {n:"Viva", c:"tools", k:"Windows voice assistant", d:"Say “Viva, open Discord” and it opens. Offline speech recognition, Gemini as the brain, and it starts with Windows.", s:"Python · Vosk · Gemini"},
     {n:"Fakkerni", c:"web", k:"Web app", d:"Lesson reminders with push notifications 30 minutes before, 5 minutes before and at the start, even with the site closed. The admin sees totals only, never anyone’s lessons.", s:"Firebase · PWA"},
     {n:"Deny", c:"mobile", k:"Mobile app", d:"Islamic app with a Quran reader, adhkar, a tasbih counter and prayer times, all saved on the phone.", s:"Flutter · SQLite", g:gh("deny")},
@@ -433,7 +435,7 @@ footer a:hover{color:var(--ink)}
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const row = o => '<li class="item"><div><h3>' + esc(o.n) + '</h3><span class="cat">' + esc(o.k) + '</span></div><p>' + esc(o.d) + '<span class="st">' + esc(o.s) + '</span></p>' +
-    (o.g ? '<a class="go" href="' + esc(o.g) + '" aria-label="View code for ' + esc(o.n) + ' on GitHub">↗</a>' : '<span class="go none" aria-hidden="true"></span>') + '</li>';
+    (o.g ? '<a class="go" href="' + esc(o.g) + '" aria-label="' + esc(o.gl || ('View code for ' + o.n + ' on GitHub')) + '">↗</a>' : '<span class="go none" aria-hidden="true"></span>') + '</li>';
 
   const ownEl = document.getElementById('own'), tabsEl = document.getElementById('tabs');
   const cats = [["all","All"],["mobile","Mobile"],["web","Web"],["tools","Tools"]];
