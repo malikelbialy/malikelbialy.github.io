@@ -32,7 +32,7 @@
     "birthDate": "2012",
     "jobTitle": "Freelance developer",
     "description": "Freelance web and mobile developer who builds websites, Flutter apps, admin panels and e-commerce stores for shops and companies in Egypt and Saudi Arabia.",
-    "image": ["https://malikelbialy.github.io/malik-el-bialy.jpg","https://malikelbialy.github.io/malik-el-bialy-studio.jpg","https://malikelbialy.github.io/malik-el-bialy-night.jpg"],
+    "image": ["https://malikelbialy.github.io/malik-el-bialy.jpg","https://malikelbialy.github.io/malik-el-bialy-presenting.jpg","https://malikelbialy.github.io/malik-el-bialy-night.jpg"],
     "url": "https://malikelbialy.github.io/",
     "homeLocation": [
       {"@type": "Place", "name": "Tanta, Egypt"},
@@ -269,10 +269,10 @@ a{color:inherit}
 </section>
 
 <style>
-.ab{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
+.ab{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
 .ab figure{margin:0 0 28px;position:relative}
 .ab figure::before{content:"";position:absolute;inset:14px -14px -14px 14px;border-radius:24px;background:var(--accent)}
-.ab .main{position:relative;display:block;width:100%;height:auto;aspect-ratio:1146/644;object-fit:cover;border-radius:24px;background:var(--line)}
+.ab .main{position:relative;display:block;width:100%;height:auto;aspect-ratio:464/630;object-fit:cover;border-radius:24px;background:var(--line)}
 .ab .pp{position:absolute;right:-10px;bottom:-34px;width:27%;height:auto;aspect-ratio:464/630;object-fit:cover;border-radius:16px;border:5px solid var(--bg);box-shadow:0 18px 30px -16px #0009}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:26px 0 0;padding:0}
 .facts div{padding:12px 0;border-top:1px solid var(--line)}
@@ -280,12 +280,12 @@ a{color:inherit}
 .facts dd{margin:2px 0 0;font-weight:600}
 .ab p.t{margin-top:18px;font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:60ch}
 .ab p.t strong{color:var(--ink)}
-@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}.ab figure{width:min(70%,280px)}}
 @media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="about" style="padding-top:0">
   <div class="wrap ab">
-    <figure class="rv"><img class="main" src="malik-el-bialy-studio.jpg" width="1146" height="644" loading="lazy" alt="Malik El-Bialy (Loka) sitting at his desk in front of his laptop and monitor"><img class="pp" src="malik-el-bialy.jpg" width="464" height="630" loading="lazy" alt="Portrait of Malik El-Bialy (Malik Elbialy, مالك البيلي)"></figure>
+    <figure class="rv"><img class="main" src="malik-el-bialy.jpg" width="464" height="630" loading="lazy" alt="Portrait of Malik El-Bialy (Malik Elbialy, مالك البيلي), freelance developer known as Loka"></figure>
     <div class="rv">
       <p class="kicker">About me</p>
       <h2>Hi, I'm Malik El-Bialy</h2>
@@ -332,8 +332,14 @@ a{color:inherit}
 #featured{background:var(--card);border-block:1px solid var(--line)}
 .ft{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .shot{margin:0}
-.shot img{display:block;width:100%;height:auto;aspect-ratio:854/458;object-fit:cover;border-radius:20px;background:#000}
-.shot figcaption{margin-top:12px;font-size:14px;color:var(--muted)}
+.stack{position:relative;padding:0 0 64px 0}
+.stack .pres{display:block;width:100%;height:auto;aspect-ratio:1070/634;object-fit:cover;border-radius:22px;background:var(--line);box-shadow:0 30px 60px -34px #000c}
+.stack .view{position:absolute;right:-18px;bottom:0;width:46%;height:auto;aspect-ratio:854/458;border-radius:14px;border:5px solid var(--card);background:#000;box-shadow:0 22px 40px -18px #000b;transition:transform .5s var(--ease)}
+.shot:hover .view{transform:translateY(-6px) rotate(-1.5deg)}
+.live{position:absolute;left:16px;top:16px;display:flex;align-items:center;gap:8px;padding:7px 12px 7px 10px;border-radius:999px;background:#0e0e10cc;color:#f2f0eb;font-size:13px;font-weight:600;backdrop-filter:blur(6px)}
+.live b{width:8px;height:8px;border-radius:50%;background:#ff4d4d;box-shadow:0 0 0 4px #ff4d4d33}
+@media(max-width:600px){.stack .view{right:8px;width:50%;border-width:4px}}
+.shot figcaption{margin-top:16px;font-size:14px;color:var(--muted)}
 .ft p.d{margin-top:18px;color:var(--muted);font-size:18px}
 .pts{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px}
 .pts li{display:flex;gap:14px;align-items:baseline}
@@ -348,8 +354,12 @@ a{color:inherit}
 <section class="band" id="featured">
   <div class="wrap ft">
     <figure class="shot rv">
-      <img src="loka-vision-pro-viewer.jpg" width="854" height="458" loading="lazy" alt="Loka Vision Pro inside the VR viewer: one image per eye with an app window floating in the room">
-      <figcaption>What you see inside the viewer: one image per eye, the room behind, an app window floating in front.</figcaption>
+      <div class="stack">
+        <img class="pres" src="malik-el-bialy-presenting.jpg" width="1070" height="634" loading="lazy" alt="Malik El-Bialy presenting Loka Vision Pro at his desk, with the app's website on his monitor">
+        <span class="live"><b aria-hidden="true"></b>Presenting Loka Vision Pro</span>
+        <img class="view" src="loka-vision-pro-viewer.jpg" width="854" height="458" loading="lazy" alt="Loka Vision Pro inside the VR viewer: one image per eye with an app window floating in the room">
+      </div>
+      <figcaption>Me presenting the app, and what you see inside the viewer: one image per eye with an app window floating in the room.</figcaption>
     </figure>
     <div class="rv">
       <p class="kicker">Featured project</p>
