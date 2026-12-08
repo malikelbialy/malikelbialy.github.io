@@ -332,7 +332,7 @@ a{color:inherit}
 #featured{background:var(--card);border-block:1px solid var(--line)}
 .ft{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .shot{margin:0}
-.shot img{display:block;width:100%;height:auto;aspect-ratio:1010/542;object-fit:cover;border-radius:20px;background:var(--line)}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:854/458;object-fit:cover;border-radius:20px;background:#000}
 .shot figcaption{margin-top:12px;font-size:14px;color:var(--muted)}
 .ft p.d{margin-top:18px;color:var(--muted);font-size:18px}
 .pts{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px}
@@ -341,13 +341,15 @@ a{color:inherit}
 .btn{display:inline-flex;align-items:center;gap:8px;margin-top:30px;text-decoration:none;font-weight:600;font-size:15px;padding:13px 20px;border-radius:999px;background:var(--ink);color:var(--bg);transition:background .2s,transform .2s var(--ease)}
 .btn:hover{background:var(--accent);color:#170a05}
 .btn:active{transform:scale(.97)}
+.btn.ghost2{background:transparent;color:var(--ink);border:1.5px solid var(--line);margin-left:8px}
+.btn.ghost2:hover{border-color:var(--ink);background:transparent;color:var(--ink)}
 @media(max-width:860px){.ft{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="featured">
   <div class="wrap ft">
     <figure class="shot rv">
-      <img src="malik-el-bialy-desk.jpg" width="1010" height="542" loading="lazy" alt="Malik El-Bialy at his desk, with the Loka Vision Pro website on the right monitor">
-      <figcaption>My desk, with the Loka Vision Pro website on the right screen.</figcaption>
+      <img src="loka-vision-pro-viewer.jpg" width="854" height="458" loading="lazy" alt="Loka Vision Pro inside the VR viewer: one image per eye with an app window floating in the room">
+      <figcaption>What you see inside the viewer: one image per eye, the room behind, an app window floating in front.</figcaption>
     </figure>
     <div class="rv">
       <p class="kicker">Featured project</p>
@@ -359,7 +361,7 @@ a{color:inherit}
         <li>Built-in voice assistant</li>
         <li>Free APKs for arm64 and armv7 phones</li>
       </ul>
-      <a class="btn" href="https://github.com/malikelbialy/Loka_Vision_Pro">View on GitHub <span aria-hidden="true">↗</span></a>
+      <a class="btn" href="https://malikelbialy.github.io/Loka_Vision_Pro/">Visit the website <span aria-hidden="true">↗</span></a> <a class="btn ghost2" href="https://github.com/malikelbialy/Loka_Vision_Pro">Source on GitHub</a>
     </div>
   </div>
 </section>

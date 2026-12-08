@@ -17,7 +17,7 @@
 
 ## Projects
 
-- Loka Vision Pro: mixed-reality Android app for a phone inside a VR viewer, with camera passthrough, floating app windows and a voice assistant. https://github.com/malikelbialy/Loka_Vision_Pro
+- Loka Vision Pro: mixed-reality Android app for a phone inside a VR viewer, with camera passthrough, floating app windows and a voice assistant. https://malikelbialy.github.io/Loka_Vision_Pro/ (source: https://github.com/malikelbialy/Loka_Vision_Pro)
 - Hum Hum (هم هم): cooking app in Arabic and English that suggests recipes with ingredients, calories per meal and how-to videos; built at 13 and featured by iSchool. https://www.facebook.com/iSchoolTech/videos/905256475922361/
 - Viva: voice assistant for Windows
 - Fakkerni: lesson-reminder web app with push notifications
