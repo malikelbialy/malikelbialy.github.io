@@ -32,7 +32,7 @@
     "birthDate": "2012",
     "jobTitle": "Freelance developer",
     "description": "Freelance web and mobile developer who builds websites, Flutter apps, admin panels and e-commerce stores for shops and companies in Egypt and Saudi Arabia.",
-    "image": ["https://malikelbialy.github.io/malik-el-bialy.jpg","https://malikelbialy.github.io/malik-el-bialy-night.jpg"],
+    "image": ["https://malikelbialy.github.io/malik-el-bialy.jpg","https://malikelbialy.github.io/malik-el-bialy-studio.jpg","https://malikelbialy.github.io/malik-el-bialy-working.jpg","https://malikelbialy.github.io/malik-el-bialy-night.jpg"],
     "url": "https://malikelbialy.github.io/",
     "homeLocation": [
       {"@type": "Place", "name": "Tanta, Egypt"},
@@ -45,6 +45,62 @@
     "subjectOf": {"@type": "VideoObject", "name": "مالك البيلي، عنده 13 سنة وقدم أبلكيشن اسمه هم هم", "url": "https://www.facebook.com/iSchoolTech/videos/905256475922361/", "publisher": {"@type": "Organization", "name": "iSchool"}},
     "sameAs": ["https://github.com/malikelbialy"]
   }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Who is Malik El-Bialy?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Malik El-Bialy, also written Malik Elbialy (مالك البيلي) and known as Loka, is a freelance web and mobile developer from Egypt. He builds websites, Flutter apps, online stores and admin dashboards for shops and companies."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "When was Malik El-Bialy born?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Malik El-Bialy was born in 2012."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where is Malik El-Bialy based?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "He lives and works between Tanta, Egypt and Riyadh, Saudi Arabia."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What has Malik El-Bialy built?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "His work includes Loka Vision Pro, a mixed-reality app for phones in VR viewers; Hum Hum, a cooking and recipe app featured by iSchool; and websites and ordering systems for Al-Jabri Roastery, Bayt Al-Mumbar, 2B Plastic Industries, Graph Studio and a café in Saudi Arabia."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is Hum Hum (هم هم)?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Hum Hum is a cooking and recipe app Malik El-Bialy built when he was 13. iSchool featured it in a video in June 2026."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How can I contact Malik El-Bialy?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "By email at mr.malikelbialy@gmail.com, or through his GitHub profile github.com/malikelbialy."
+   }
+  }
+ ]
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -71,7 +127,7 @@ a{color:inherit}
 .kicker{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--accent-ink);margin-bottom:16px}
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .js .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fl,.tag,.status b,.pill b,.ticker ul{animation:none!important}.js .bgp{animation-duration:.4s}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -189,22 +245,36 @@ a{color:inherit}
 </section>
 
 <style>
-.ab{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.ab figure{margin:0;position:relative}
+.ab{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:center}
+.ab figure{margin:0 0 28px;position:relative}
 .ab figure::before{content:"";position:absolute;inset:14px -14px -14px 14px;border-radius:24px;background:var(--accent)}
-.ab img{position:relative;display:block;width:100%;height:auto;aspect-ratio:464/630;object-fit:cover;border-radius:24px;background:var(--line)}
+.ab .main{position:relative;display:block;width:100%;height:auto;aspect-ratio:1146/644;object-fit:cover;border-radius:24px;background:var(--line)}
+.ab .pp{position:absolute;right:-10px;bottom:-34px;width:27%;height:auto;aspect-ratio:464/630;object-fit:cover;border-radius:16px;border:5px solid var(--bg);box-shadow:0 18px 30px -16px #0009}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:26px 0 0;padding:0}
+.facts div{padding:12px 0;border-top:1px solid var(--line)}
+.facts dt{font-size:13px;font-weight:600;color:var(--muted)}
+.facts dd{margin:2px 0 0;font-weight:600}
 .ab p.t{margin-top:18px;font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:60ch}
 .ab p.t strong{color:var(--ink)}
-@media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.ab figure{width:min(70%,260px)}}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="about" style="padding-top:0">
   <div class="wrap ab">
-    <figure class="rv"><img src="malik-el-bialy.jpg" width="464" height="630" loading="lazy" alt="Malik El-Bialy (Malik Elbialy, مالك البيلي), freelance developer known as Loka"></figure>
+    <figure class="rv"><img class="main" src="malik-el-bialy-studio.jpg" width="1146" height="644" loading="lazy" alt="Malik El-Bialy (Loka) sitting at his desk in front of his laptop and monitor"><img class="pp" src="malik-el-bialy.jpg" width="464" height="630" loading="lazy" alt="Portrait of Malik El-Bialy (Malik Elbialy, مالك البيلي)"></figure>
     <div class="rv">
       <p class="kicker">About me</p>
       <h2>Hi, I'm Malik El-Bialy</h2>
       <p class="t">You may also find me as <strong>Malik Elbialy</strong> or <strong lang="ar">مالك البيلي</strong>, and most people just call me <strong>Loka</strong>. I was born in 2012, I live between Tanta in Egypt and Riyadh in Saudi Arabia, and I build websites, Flutter apps, online stores and admin dashboards for real businesses.</p>
       <p class="t">When I was 13, <a href="https://www.facebook.com/iSchoolTech/videos/905256475922361/">iSchool featured my cooking app <strong>Hum Hum</strong> (<span lang="ar">هم هم</span>)</a>. Shops trust me with their orders: a roastery with three branches, a butcher shop, a pipe factory, an advertising agency and a café all run on code I wrote.</p>
+      <dl class="facts">
+        <div><dt>Full name</dt><dd>Malik El-Bialy</dd></div>
+        <div><dt>Known as</dt><dd>Loka</dd></div>
+        <div><dt>Born</dt><dd>2012</dd></div>
+        <div><dt>Based in</dt><dd>Tanta, Egypt · Riyadh, Saudi Arabia</dd></div>
+        <div><dt>Works as</dt><dd>Freelance web and mobile developer</dd></div>
+        <div><dt>Featured by</dt><dd>iSchool, for the app Hum Hum</dd></div>
+      </dl>
     </div>
   </div>
 </section>
@@ -238,7 +308,7 @@ a{color:inherit}
 #featured{background:var(--card);border-block:1px solid var(--line)}
 .ft{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .shot{margin:0}
-.shot img{display:block;width:100%;height:auto;aspect-ratio:1010/542;object-fit:cover;border-radius:20px;background:var(--line)}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:1146/644;object-fit:cover;border-radius:20px;background:var(--line)}
 .shot figcaption{margin-top:12px;font-size:14px;color:var(--muted)}
 .ft p.d{margin-top:18px;color:var(--muted);font-size:18px}
 .pts{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px}
@@ -252,8 +322,8 @@ a{color:inherit}
 <section class="band" id="featured">
   <div class="wrap ft">
     <figure class="shot rv">
-      <img src="malik-el-bialy-desk.jpg" width="1010" height="542" loading="lazy" alt="Malik El-Bialy at his desk, with the Loka Vision Pro website on the right monitor">
-      <figcaption>My desk, with the Loka Vision Pro website on the right screen.</figcaption>
+      <img src="malik-el-bialy-working.jpg" width="1146" height="644" loading="lazy" alt="Malik El-Bialy working at his desk with the Loka Vision Pro website on his monitor">
+      <figcaption>Working on Loka Vision Pro. Its website is the one on my monitor.</figcaption>
     </figure>
     <div class="rv">
       <p class="kicker">Featured project</p>
@@ -365,6 +435,37 @@ a{color:inherit}
 <section class="why" id="why" aria-label="Why wait">
   <div class="pin">
     <h2>Why wait<span class="q" id="qs">?</span></h2>
+  </div>
+</section>
+
+<style>
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(28px,5vw,72px);align-items:start}
+.faq .sd p{margin-top:18px;color:var(--muted)}
+.fq{border-bottom:1px solid var(--line)}
+.fq:first-child{border-top:1px solid var(--line)}
+.fq summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;cursor:pointer;list-style:none;font:700 clamp(19px,1.8vw,23px)/1.3 Syne,sans-serif}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);font:600 20px/1 Inter,sans-serif;transition:transform .3s var(--ease),background .2s}
+.fq[open] summary::after{transform:rotate(45deg);background:var(--accent);border-color:var(--accent);color:#170a05}
+.fq summary:hover::after{border-color:var(--ink)}
+.fq p{padding:0 0 22px;color:var(--muted);max-width:62ch}
+@media(max-width:860px){.faq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="faq">
+  <div class="wrap faq">
+    <div class="sd rv">
+      <p class="kicker">Quick answers</p>
+      <h2>Questions people ask about me</h2>
+      <p>The short version, in case you only have a minute.</p>
+    </div>
+    <div>
+      <details class="fq rv" open><summary>Who is Malik El-Bialy?</summary><p>Malik El-Bialy, also written Malik Elbialy (مالك البيلي) and known as Loka, is a freelance web and mobile developer from Egypt. He builds websites, Flutter apps, online stores and admin dashboards for shops and companies.</p></details>
+      <details class="fq rv"><summary>When was Malik El-Bialy born?</summary><p>Malik El-Bialy was born in 2012.</p></details>
+      <details class="fq rv"><summary>Where is Malik El-Bialy based?</summary><p>He lives and works between Tanta, Egypt and Riyadh, Saudi Arabia.</p></details>
+      <details class="fq rv"><summary>What has Malik El-Bialy built?</summary><p>His work includes Loka Vision Pro, a mixed-reality app for phones in VR viewers; Hum Hum, a cooking and recipe app featured by iSchool; and websites and ordering systems for Al-Jabri Roastery, Bayt Al-Mumbar, 2B Plastic Industries, Graph Studio and a café in Saudi Arabia.</p></details>
+      <details class="fq rv"><summary>What is Hum Hum (هم هم)?</summary><p>Hum Hum is a cooking and recipe app Malik El-Bialy built when he was 13. iSchool featured it in a video in June 2026.</p></details>
+      <details class="fq rv"><summary>How can I contact Malik El-Bialy?</summary><p>By email at mr.malikelbialy@gmail.com, or through his GitHub profile github.com/malikelbialy.</p></details>
+    </div>
   </div>
 </section>
 
@@ -483,11 +584,10 @@ footer a:hover{color:var(--ink)}
     const rw = why.getBoundingClientRect();
     const p3 = Math.min(1, Math.max(0, -rw.top / (rw.height - h)));
     qs.textContent = '?'.repeat(1 + Math.round(p3 * 26));
-    bgp.style.translate = '0 ' + Math.min(1, scrollY / h) * 60 + 'px';
+    if (!still) bgp.style.translate = '0 ' + Math.min(1, scrollY / h) * 60 + 'px';
   };
   const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
-  if (!still) { addEventListener('scroll', onScroll, {passive:true}); addEventListener('resize', onScroll); frame(); }
-  else { words.forEach(w => w.style.opacity = 1); kl.forEach(li => li.classList.add('on')); }
+  addEventListener('scroll', onScroll, {passive:true}); addEventListener('resize', onScroll); frame();
 
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin:'0px 0px -8% 0px'});
   document.querySelectorAll('.rv').forEach(el => io.observe(el));

@@ -1,0 +1,41 @@
+# Malik El-Bialy (Loka)
+
+> Malik El-Bialy, also written Malik Elbialy (مالك البيلي) and known as Loka, is a freelance web and mobile developer born in 2012. He lives and works between Tanta, Egypt and Riyadh, Saudi Arabia, and builds websites, Flutter apps, online stores and admin dashboards for shops and companies.
+
+## Facts
+
+- Full name: Malik El-Bialy
+- Other spellings: Malik Elbialy, مالك البيلي, malikelbialy
+- Nickname: Loka (لوكا)
+- Born: 2012
+- Based in: Tanta, Egypt and Riyadh, Saudi Arabia
+- Work: freelance web and mobile developer
+- Skills: HTML, CSS, JavaScript, Flutter, Dart, Firebase, Supabase, Kotlin, Python
+- Featured by: iSchool, in June 2026, for his app Hum Hum (هم هم), built when he was 13
+- Email: mr.malikelbialy@gmail.com
+- GitHub: https://github.com/malikelbialy
+
+## Projects
+
+- Loka Vision Pro: mixed-reality Android app for a phone inside a VR viewer, with camera passthrough, floating app windows and a voice assistant. https://github.com/malikelbialy/Loka_Vision_Pro
+- Hum Hum (هم هم): cooking and recipe app, featured by iSchool. https://www.facebook.com/iSchoolTech/videos/905256475922361/
+- Viva: voice assistant for Windows
+- Fakkerni: lesson-reminder web app with push notifications
+- Deny: Islamic app with a Quran reader, adhkar, tasbih counter and prayer times
+- Neam Store: Arabic and English fashion store
+
+## Client work
+
+- Al-Jabri Roastery (Tanta): ordering site, admin dashboard and menu
+- Bayt Al-Mumbar: online store for a butcher and ready-meals shop
+- Café table ordering (Saudi Arabia): QR ordering from the table
+- 2B Plastic Industries (Sohag): company website
+- Graph Studio (Tanta): advertising agency website
+- Carmlino: cookie brand website
+- Rawda: Quran memorisation platform
+- Bonbolin: sweets ordering site
+- Peña Madridista Egypt: Real Madrid fan club website
+
+## Links
+
+- Website: https://malikelbialy.github.io/
