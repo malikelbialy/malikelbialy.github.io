@@ -32,7 +32,7 @@
     "birthDate": "2012",
     "jobTitle": "Freelance developer",
     "description": "Freelance web and mobile developer who builds websites, Flutter apps, admin panels and e-commerce stores for shops and companies in Egypt and Saudi Arabia.",
-    "image": ["https://malikelbialy.github.io/malik-el-bialy.jpg","https://malikelbialy.github.io/malik-el-bialy-presenting.jpg","https://malikelbialy.github.io/malik-el-bialy-night.jpg"],
+    "image": ["https://malikelbialy.github.io/malik-el-bialy.jpg","https://malikelbialy.github.io/malik-el-bialy-night.jpg"],
     "url": "https://malikelbialy.github.io/",
     "homeLocation": [
       {"@type": "Place", "name": "Tanta, Egypt"},
@@ -332,6 +332,7 @@ a{color:inherit}
 #featured{background:var(--card);border-block:1px solid var(--line)}
 .ft{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .shot{margin:0}
+.solo{display:block;width:100%;height:auto;aspect-ratio:854/458;border-radius:22px;background:#000;box-shadow:0 30px 60px -34px #000c}
 .stack{position:relative;padding:0 0 64px 0}
 .stack .pres{display:block;width:100%;height:auto;aspect-ratio:1070/634;object-fit:cover;border-radius:22px;background:var(--line);box-shadow:0 30px 60px -34px #000c}
 .stack .view{position:absolute;right:-18px;bottom:0;width:46%;height:auto;aspect-ratio:854/458;border-radius:14px;border:5px solid var(--card);background:#000;box-shadow:0 22px 40px -18px #000b;transition:transform .5s var(--ease)}
@@ -354,12 +355,8 @@ a{color:inherit}
 <section class="band" id="featured">
   <div class="wrap ft">
     <figure class="shot rv">
-      <div class="stack">
-        <img class="pres" src="malik-el-bialy-presenting.jpg" width="1070" height="634" loading="lazy" alt="Malik El-Bialy presenting Loka Vision Pro at his desk, with the app's website on his monitor">
-        <span class="live"><b aria-hidden="true"></b>Presenting Loka Vision Pro</span>
-        <img class="view" src="loka-vision-pro-viewer.jpg" width="854" height="458" loading="lazy" alt="Loka Vision Pro inside the VR viewer: one image per eye with an app window floating in the room">
-      </div>
-      <figcaption>Me presenting the app, and what you see inside the viewer: one image per eye with an app window floating in the room.</figcaption>
+      <img class="solo" src="loka-vision-pro-viewer.jpg" width="854" height="458" loading="lazy" alt="Loka Vision Pro inside the VR viewer: one image per eye with an app window floating in the room">
+      <figcaption>What you see inside the viewer: one image per eye, the room behind, an app window floating in front.</figcaption>
     </figure>
     <div class="rv">
       <p class="kicker">Featured project</p>
