@@ -39,3 +39,26 @@
 ## Links
 
 - Website: https://malikelbialy.github.io/
+
+## Project pages (all projects: https://malikelbialy.github.io/projects/)
+
+### Apps by Malik El-Bialy
+
+- Masrofi (مصروفي): Type in your salary, log what you spend, and see what's left and how much of your pay you're saving. https://malikelbialy.github.io/projects/masrofi/ Downloads: https://github.com/malikelbialy/masrofi/releases/latest/download/masrofi.apk, https://github.com/malikelbialy/masrofi/releases/latest/download/masrofi-windows.zip
+- Deny (دَيْن): Quran by surah, daily adhkar, a tasbih counter and prayer times for your city, in one Arabic app. https://malikelbialy.github.io/projects/deny/ Downloads: https://github.com/malikelbialy/deny/releases/latest/download/deny.apk
+- UNotes: Write a note, file it under a category, set a reminder time and see how your notes add up. https://malikelbialy.github.io/projects/unotes/ Downloads: https://github.com/malikelbialy/unotes/releases/latest/download/unotes.apk, https://github.com/malikelbialy/unotes/releases/latest/download/unotes-windows.zip
+- Zaki Chat (زكي شات): An Arabic and English AI chat that also finds or generates images when you ask for one. https://malikelbialy.github.io/projects/zaki-chat/
+- Neam Store (نِعَم): An Arabic and English fashion store with a cart, checkout and an admin side. https://malikelbialy.github.io/projects/neam-store/
+
+### Websites Malik El-Bialy built for clients
+
+- Al-Jabri Roastery (محمصة الجابري), Nuts and roastery · Tanta, 3 branches: Ordering site and menu for a Tanta roastery, priced by weight, with every order sent straight to the shop. Live: https://malikelbialy.github.io/ELGABRY/ Page: https://malikelbialy.github.io/projects/al-jabri-roastery/
+- Bayt Al-Mumbar (بيت الممبار), Egyptian home food · Riyadh: Online ordering for Egyptian home-cooked food, with per-kilo prices and an owner who approves each order. Live: https://malikelbialy.github.io/bayt-al-mumbar/ Page: https://malikelbialy.github.io/projects/bayt-al-mumbar/
+- Sidr Café table ordering (سِدر), Specialty café · Saudi Arabia: Scan the QR on your table, order, order again, and pay one bill at the end. Live: https://malikelbialy.github.io/cafe/ Page: https://malikelbialy.github.io/projects/sidr-cafe/
+- 2B Plastic Industries (2B للصناعات البلاستيكية), Pipe manufacturer · Sohag: Company website for a maker of drinking-water and drainage pipes and fittings. Live: https://malikelbialy.github.io/2B/ Page: https://malikelbialy.github.io/projects/2b-plastic-industries/
+- Graph Studio, Advertising agency and packaging · Tanta: Website for an advertising agency that also runs its own packaging factory. Live: https://malikelbialy.github.io/GRAPH-STUDIO/ Page: https://malikelbialy.github.io/projects/graph-studio/
+- Bonbolin (بونبولين), Sweets shop: A sweets menu where each order goes straight to the shop on WhatsApp. Live: https://malikelbialy.github.io/bomboleen/ Page: https://malikelbialy.github.io/projects/bonbolin/
+- Peña Madridista Café Madrid Cairo, Real Madrid fan club · Cairo: Website for the Real Madrid fan club in Cairo, founded in 2008. Live: https://malikelbialy.github.io/pena_madridista_cairo/ Page: https://malikelbialy.github.io/projects/pena-madridista-cairo/
+- Eslam El-Ganainy, Arabic teacher (الأستاذ إسلام الجنايني), Arabic tutor: Course site for an Arabic teacher with over ten years of experience, from foundations to advanced levels. Live: https://malikelbialy.github.io/Eslam-elganyny/ Page: https://malikelbialy.github.io/projects/eslam-el-ganainy/
+- Eslam Ahmed Elgennawy, Personal site · Chief Product Officer: Personal profile site for a CPO: experience, skills, education and contact. Live: https://malikelbialy.github.io/EAE/ Page: https://malikelbialy.github.io/projects/eslam-elgennawy/
+- Ziad Mohamed Gamal (زياد محمد جمال), Portfolio · designer and writer: Arabic portfolio for a creator who works in video design, game development and creative writing. Live: https://malikelbialy.github.io/ZM/ Page: https://malikelbialy.github.io/projects/ziad-mohamed-gamal/

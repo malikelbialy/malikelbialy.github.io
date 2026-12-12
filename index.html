@@ -423,6 +423,9 @@ a{color:inherit}
 .item{display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr) auto;gap:10px 36px;align-items:center;padding:24px 16px;margin-inline:-16px;border-bottom:1px solid var(--line);border-radius:14px;transition:background .25s}
 .item:hover{background:color-mix(in srgb,var(--accent) 8%,transparent)}
 .item h3{font-size:clamp(21px,2vw,25px)}
+.item h3 .pl{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .3s var(--ease)}
+.item h3 .pl:hover,.item h3 .pl:focus-visible{background-size:100% 2px}
+.hd .all{display:inline-block;margin-top:8px;font-weight:600;color:var(--accent-ink);text-underline-offset:3px}
 .item .cat{display:block;margin-top:6px;font:500 14px/1.3 Inter,sans-serif;color:var(--accent-ink)}
 .item p{color:var(--muted);max-width:62ch}
 .item .st{display:block;margin-top:8px;font-size:14px;opacity:.85}
@@ -444,10 +447,10 @@ a{color:inherit}
   <div class="wrap">
     <div class="hd rv">
       <div><p class="kicker">My own products</p><h2>Things I build for myself</h2></div>
-      <p>Apps and tools I made to solve my own problems or to learn something new. The arrow opens the code.</p>
+      <p>Apps and tools I made to solve my own problems or to learn something new. The name opens the project page with downloads, the arrow opens the code. <a class="all" href="projects/">See every project →</a></p>
     </div>
     <div class="tabs" role="group" aria-label="Filter projects" id="tabs"></div>
-    <ul class="list" id="own"></ul>
+    <ul class="list" id="own"><li class="empty"><a href="projects/">Browse all projects</a></li></ul>
   </div>
 </section>
 <section class="band" id="clients">
@@ -575,27 +578,33 @@ footer a:hover{color:var(--ink)}
     {n:"Hum Hum \u00b7 \u0647\u0645 \u0647\u0645", c:"mobile", k:"Mobile app \u00b7 featured by iSchool", d:"A cooking app in Arabic and English for people who can\u2019t decide what to eat. It suggests recipes with their ingredients, the calories in each meal and a video showing how to make it. I built it at 13 and iSchool featured it in June 2026.", s:"Featured by iSchool", g:"https://www.facebook.com/iSchoolTech/videos/905256475922361/", gl:"Watch the iSchool video about Hum Hum"},
     {n:"Viva", c:"tools", k:"Windows voice assistant", d:"Say “Viva, open Discord” and it opens. Offline speech recognition, Gemini as the brain, and it starts with Windows.", s:"Python · Vosk · Gemini"},
     {n:"Fakkerni", c:"web", k:"Web app", d:"Lesson reminders with push notifications 30 minutes before, 5 minutes before and at the start, even with the site closed. The admin sees totals only, never anyone’s lessons.", s:"Firebase · PWA"},
-    {n:"Deny", c:"mobile", k:"Mobile app", d:"Islamic app with a Quran reader, adhkar, a tasbih counter and prayer times, all saved on the phone.", s:"Flutter · SQLite", g:gh("deny")},
+    {n:"Deny", c:"mobile", k:"Mobile app", d:"Islamic app with a Quran reader, adhkar, a tasbih counter and prayer times, all saved on the phone.", s:"Flutter · SQLite · APK download", g:gh("deny"), p:"deny"},
+    {n:"Masrofi", c:"mobile", k:"Budget app · Android and Windows", d:"Type in your salary, log what you spend, and see what’s left and your savings rate. One-tap buttons for the things you buy often, and everything stays saved on the device.", s:"Flutter · APK and Windows download", g:gh("masrofi"), p:"masrofi"},
+    {n:"UNotes", c:"mobile", k:"Notes app · Android and Windows", d:"Notes with categories, a reminder time on any note and a statistics screen, saved on the device.", s:"Flutter · APK and Windows download", g:gh("unotes"), p:"unotes"},
+    {n:"Zaki Chat", c:"web", k:"AI chat", d:"Arabic and English AI chat that finds or generates an image when you ask for one. You bring your own free Groq key, and it never leaves your browser.", s:"JavaScript · Groq", g:gh("Zaki-Chat"), p:"zaki-chat"},
     {n:"Social X", c:"mobile", k:"Mobile app", d:"Social app with a real-time feed, stories, chat and an admin dashboard.", s:"Flutter · Firebase"},
-    {n:"Neam Store", c:"web", k:"Online store", d:"Arabic and English fashion store, moved from browser storage to Firestore and deployed on Netlify.", s:"Firestore · Netlify", g:gh("NEAM")},
+    {n:"Neam Store", c:"web", k:"Online store", d:"Arabic and English fashion store, moved from browser storage to Firestore and deployed on Netlify.", s:"Firestore · Netlify", g:gh("NEAM"), p:"neam-store"},
     {n:"Behind the Goal", c:"web", k:"Web app", d:"Live matches, fixtures, standings, top scorers, team search and head-to-head comparisons on one page.", s:"JavaScript · API-Football"},
     {n:"Phone remote", c:"tools", k:"Python tool", d:"Controls a laptop from a phone: screen mirroring, mouse control and system commands, behind a PIN.", s:"Python · Flask"},
     {n:"IVORY LSPD", c:"tools", k:"FiveM uniform pack", d:"Police uniforms made for a FiveM roleplay server, tested on my own server before delivery.", s:"FiveM"}
   ];
   const client = [
-    {n:"Al-Jabri Roastery", k:"Tanta · 3 branches", d:"Ordering site, admin dashboard and menu page. Weight-based pricing, nearest-branch detection, coupons, order tracking and a Telegram alert for every order.", s:"Supabase · Telegram bot", g:gh("ELGABRY")},
-    {n:"Bayt Al-Mumbar", k:"Butcher and ready meals", d:"Store with per-kilo pricing, coupons and limited-stock labels. The admin accepts or rejects each order.", s:"Supabase", g:gh("bayt-al-mumbar")},
-    {n:"Café table ordering", k:"Saudi Arabia", d:"Scan the QR on your table, order, order again, then pay one combined bill. Orders land on the barista’s tablet; car orders carry the plate and colour.", s:"Firebase", g:gh("cafe")},
-    {n:"2B Plastic Industries", k:"Pipe manufacturer · Sohag", d:"Company website with a full spec page for each PP-R and UPVC product line.", s:"HTML · CSS · JavaScript", g:gh("2B")},
-    {n:"Graph Studio", k:"Advertising agency · Tanta", d:"Agency website with services, packaging work and client portfolios.", s:"HTML · CSS · JavaScript", g:gh("GRAPH-STUDIO")},
+    {n:"Al-Jabri Roastery", k:"Tanta · 3 branches", d:"Ordering site, admin dashboard and menu page. Weight-based pricing, nearest-branch detection, coupons, order tracking and a Telegram alert for every order.", s:"Supabase · Telegram bot", g:gh("ELGABRY"), p:"al-jabri-roastery"},
+    {n:"Bayt Al-Mumbar", k:"Butcher and ready meals", d:"Store with per-kilo pricing, coupons and limited-stock labels. The admin accepts or rejects each order.", s:"Supabase", g:gh("bayt-al-mumbar"), p:"bayt-al-mumbar"},
+    {n:"Café table ordering", k:"Saudi Arabia", d:"Scan the QR on your table, order, order again, then pay one combined bill. Orders land on the barista’s tablet; car orders carry the plate and colour.", s:"Firebase", g:gh("cafe"), p:"sidr-cafe"},
+    {n:"2B Plastic Industries", k:"Pipe manufacturer · Sohag", d:"Company website with a full spec page for each PP-R and UPVC product line.", s:"HTML · CSS · JavaScript", g:gh("2B"), p:"2b-plastic-industries"},
+    {n:"Graph Studio", k:"Advertising agency · Tanta", d:"Agency website with services, packaging work and client portfolios.", s:"HTML · CSS · JavaScript", g:gh("GRAPH-STUDIO"), p:"graph-studio"},
     {n:"Carmlino", k:"Cookies · North Coast and Tanta", d:"Showcase site for a homemade American-style cookie brand and its six flavours.", s:"HTML · CSS"},
     {n:"Rawda", k:"Quran teacher", d:"Platform for a sheikh to follow his students: memorisation logs, completions and subscriptions.", s:"Firebase"},
-    {n:"Bonbolin", k:"Sweets shop", d:"Ordering site that sends each order straight to WhatsApp.", s:"WhatsApp ordering", g:gh("bomboleen")},
-    {n:"Peña Madridista Egypt", k:"Fan club · Cairo", d:"Website for the Real Madrid fan club in Cairo.", s:"HTML · CSS", g:gh("pena_madridista_cairo")}
+    {n:"Bonbolin", k:"Sweets shop", d:"Ordering site that sends each order straight to WhatsApp.", s:"WhatsApp ordering", g:gh("bomboleen"), p:"bonbolin"},
+    {n:"Peña Madridista Egypt", k:"Fan club · Cairo", d:"Website for the Real Madrid fan club in Cairo.", s:"JavaScript · Firebase", g:gh("pena_madridista_cairo"), p:"pena-madridista-cairo"},
+    {n:"Eslam El-Ganainy", k:"Arabic teacher", d:"Course site for an Arabic teacher with over ten years of experience, with student and parent login.", s:"Firebase", g:gh("Eslam-elganyny"), p:"eslam-el-ganainy"},
+    {n:"Eslam Ahmed Elgennawy", k:"Chief Product Officer", d:"Personal profile site: experience, skills, education and contact.", s:"HTML · CSS · JavaScript", g:gh("EAE"), p:"eslam-elgennawy"},
+    {n:"Ziad Mohamed Gamal", k:"Designer and writer", d:"Arabic portfolio for video design, game development and creative writing.", s:"HTML · CSS · JavaScript", g:gh("ZM"), p:"ziad-mohamed-gamal"}
   ];
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const row = o => '<li class="item"><div><h3>' + esc(o.n) + '</h3><span class="cat">' + esc(o.k) + '</span></div><p>' + esc(o.d) + '<span class="st">' + esc(o.s) + '</span></p>' +
+  const row = o => '<li class="item"><div><h3>' + (o.p ? '<a class="pl" href="projects/' + esc(o.p) + '/">' + esc(o.n) + '</a>' : esc(o.n)) + '</h3><span class="cat">' + esc(o.k) + '</span></div><p>' + esc(o.d) + '<span class="st">' + esc(o.s) + '</span></p>' +
     (o.g ? '<a class="go" href="' + esc(o.g) + '" aria-label="' + esc(o.gl || ('View code for ' + o.n + ' on GitHub')) + '">↗</a>' : '<span class="go none" aria-hidden="true"></span>') + '</li>';
 
   const ownEl = document.getElementById('own'), tabsEl = document.getElementById('tabs');
