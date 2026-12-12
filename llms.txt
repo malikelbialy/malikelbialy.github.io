@@ -32,7 +32,6 @@
 - 2B Plastic Industries (Sohag): company website
 - Graph Studio (Tanta): advertising agency website
 - Carmlino: cookie brand website
-- Rawda: Quran memorisation platform
 - Bonbolin: sweets ordering site
 - Peña Madridista Egypt: Real Madrid fan club website
 
@@ -47,7 +46,6 @@
 - Masrofi (مصروفي): Type in your salary, log what you spend, and see what's left and how much of your pay you're saving. https://malikelbialy.github.io/projects/masrofi/ Downloads: https://github.com/malikelbialy/masrofi/releases/latest/download/masrofi.apk, https://github.com/malikelbialy/masrofi/releases/latest/download/masrofi-windows.zip
 - Deny (دَيْن): Quran by surah, daily adhkar, a tasbih counter and prayer times for your city, in one Arabic app. https://malikelbialy.github.io/projects/deny/ Downloads: https://github.com/malikelbialy/deny/releases/latest/download/deny.apk
 - UNotes: Write a note, file it under a category, set a reminder time and see how your notes add up. https://malikelbialy.github.io/projects/unotes/ Downloads: https://github.com/malikelbialy/unotes/releases/latest/download/unotes.apk, https://github.com/malikelbialy/unotes/releases/latest/download/unotes-windows.zip
-- Zaki Chat (زكي شات): An Arabic and English AI chat that also finds or generates images when you ask for one. https://malikelbialy.github.io/projects/zaki-chat/
 - Neam Store (نِعَم): An Arabic and English fashion store with a cart, checkout and an admin side. https://malikelbialy.github.io/projects/neam-store/
 
 ### Websites Malik El-Bialy built for clients
