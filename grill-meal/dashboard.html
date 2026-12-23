@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grill Meal kitchen screen (sample)</title><meta name="robots" content="noindex"><meta name="theme-color" content="#3a1708">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@700;800&family=Hind:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/dash.css"></head><body>
+<header><h1>Grill Meal kitchen</h1>
+<nav aria-label="Screens"><button type="button" data-tab="orders" aria-pressed="true">Orders</button><button type="button" data-tab="stock" aria-pressed="false">Menu and prices</button></nav>
+<button type="button" id="sound" aria-pressed="false">Turn on the order sound</button></header>
+<dl id="stats"></dl>
+<main><section id="orders" aria-label="Orders"></section>
+<section id="stock" hidden><p>Change a price or mark a dish sold out, and customers see it right away.</p><div id="rows"></div></section></main>
+<footer><button type="button" id="sample">Add a test order</button><button type="button" id="wipe">Clear test orders</button><p>Sample by Malik El-Bialy, not the restaurant’s own system.</p></footer>
+<div id="toast" role="status"></div>
+<script src="assets/data.js"></script><script src="assets/dash.js"></script></body></html>

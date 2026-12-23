@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grill Meal, Thuqbah: order page (sample)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Sample order page for Grill Meal: karahi by the half kilo, broast, pizza and grilled fish. Pick, send, and the kitchen sees it.">
+<meta name="theme-color" content="#f4811f">
+<meta property="og:title" content="Grill Meal: order page (sample)">
+<meta property="og:description" content="Pick your dishes and the order shows up on the kitchen screen.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1700760934249-93efbb574d23?w=1200&h=630&q=75&fm=jpg&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f4811f' d='M0 0h32v32H0z'/%3E%3Ccircle cx='16' cy='16' r='12' fill='%233a1708'/%3E%3Ccircle cx='16' cy='16' r='8.5' fill='%23b3190f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@700;800&family=Hind:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@700&display=swap&text=%DA%86%DA%A9%D9%86%20%DA%A9%DA%91%D8%A7%DB%81%DB%8C%D9%85%D9%B9%D8%A8%D8%B1%D9%88%D8%B3%DA%AF%D9%84%D9%81%D8%B4" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+<p class="note"><span>Sample page made for Grill Meal by Malik El-Bialy. It is not the restaurant’s official site.</span> <a href="live.html">Watch an order reach the kitchen</a></p>
+
+<div class="floor"><div class="page">
+  <main>
+    <header>
+      <p>Fresh karahi, broast, pizza and grilled fish in Thuqbah, Al Khobar. Tap a price to start your order.</p>
+      <h1>Grill Meal</h1>
+    </header>
+    <div class="table" id="menu"></div>
+    <section class="buffet" aria-labelledby="bt">
+      <div><h2 id="bt">Buffet on Thursday and Friday</h2><p>All in one place, at the restaurant in Thuqbah. Call for the time and the price.</p></div>
+      <a class="btn dark" href="tel:0583892500">Call 058 389 2500</a>
+    </section>
+  </main>
+
+  <dialog id="slip" aria-labelledby="ct"><form id="form" novalidate>
+    <div class="dh"><h2 id="ct">Your order</h2><button type="button" class="x" data-close aria-label="Close">×</button></div>
+    <p class="fine">Sample: orders go to the sample kitchen screen, not to the restaurant.</p>
+    <p id="empty">Nothing here yet. Tap a price and the dish lands here.</p>
+    <ul id="lines"></ul>
+    <div id="fields">
+      <fieldset class="seg"><legend>How do you want it?</legend>
+        <label><input type="radio" name="way" value="Delivery" checked><span>Delivery</span></label>
+        <label><input type="radio" name="way" value="Pickup"><span>Pickup</span></label>
+        <label><input type="radio" name="way" value="Dine in"><span>Dine in</span></label></fieldset>
+      <div class="two">
+        <label>Name<input name="name" autocomplete="given-name" maxlength="40"></label>
+        <label>Mobile<input name="phone" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx" maxlength="16"></label></div>
+      <label id="placeBox"><span id="placeL">Address</span><input name="place" autocomplete="street-address" maxlength="90" placeholder="Street, building, floor"></label>
+      <label>Note for the kitchen<input name="note" maxlength="140" placeholder="Less spicy, no onion"></label>
+      <fieldset class="seg"><legend>Pay when you get it</legend>
+        <label><input type="radio" name="pay" value="Cash" checked><span>Cash</span></label>
+        <label><input type="radio" name="pay" value="Card"><span>Card</span></label></fieldset>
+      <p class="err" id="err" role="alert"></p>
+      <div class="sum"><p><b id="sum"></b><small id="fee"></small></p><button class="btn">Send order</button></div>
+    </div>
+  </form></dialog>
+</div></div>
+
+<footer>
+  <p>Sample by Malik El-Bialy, <a href="mailto:mr.malikelbialy@gmail.com">mr.malikelbialy@gmail.com</a>. Prices are from the offers Grill Meal posted on Facebook in October. Burgers, Turkish shawarma, BBQ platters and the Chinese dishes go in with the full menu. Photos are from Unsplash.</p>
+  <a href="dashboard.html">Kitchen screen</a>
+</footer>
+
+<button type="button" class="bar" id="bar" hidden><span id="barN"></span><b>See your order</b><span id="barT"></span></button>
+<button type="button" class="mine" id="mine" hidden></button>
+
+<dialog id="track" aria-labelledby="tt"><div>
+  <div class="dh"><h2 id="tt"></h2><button type="button" class="x" data-close aria-label="Close">×</button></div>
+  <ol id="stages"></ol>
+  <p id="trackNote"></p>
+  <a class="btn" href="dashboard.html" target="_blank" rel="noopener">Open the kitchen screen</a>
+  <p class="fine">Move the order along there and this list follows. No food is on the way: this is a sample.</p>
+</div></dialog>
+<script src="assets/data.js"></script><script src="assets/site.js"></script>
+</body></html>
