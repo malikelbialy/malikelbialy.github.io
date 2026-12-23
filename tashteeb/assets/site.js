@@ -44,7 +44,7 @@ units();
 /* ---- الطلبات ---- */
 let want;
 const form = $('askForm'), daysNext = [1, 2, 3, 4, 5].map(d => new Date(Date.now() + d * 864e5).toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' }).replace('،', ''));
-$('daysList').innerHTML = daysNext.map((d, i) => `<label><input type="radio" name="day" value="${d}"${i ? '' : ' checked'}><span>${d}</span></label>`).join('');
+$('daysList').innerHTML = daysNext.map((d, i) => `<label><input type="radio" name="day" value="${d}"${i ? '' : ' checked'}><span>${d.split(" ").slice(0, 2).join(" ")}</span></label>`).join('');
 function open(w, go) { want = w; $('at').textContent = w.title; $('askOn').textContent = w.on; $('askGo').textContent = go; $('dayBox').hidden = w.kind !== 'معاينة'; $('askErr').textContent = ''; $('ask').showModal(); }
 $('ask').addEventListener('click', e => { if (e.target === $('ask') || e.target.closest('[data-close]')) $('ask').close(); });
 form.addEventListener('input', e => { e.target.removeAttribute('aria-invalid'); $('askErr').textContent = ''; });
