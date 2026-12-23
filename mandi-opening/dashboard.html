@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opening week bookings (sample)</title><meta name="robots" content="noindex"><meta name="theme-color" content="#2e180b">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Zain:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/dash.css"></head><body>
+<header><h1>Opening week bookings</h1><a href="index.html">Open the booking page</a></header>
+<nav id="days" aria-label="Days"></nav>
+<main><section aria-label="People booked by hour"><h2 id="dayName"></h2><ul id="hours"></ul></section><section id="list" aria-label="Bookings" aria-live="polite"></section></main>
+<footer><button type="button" id="sample">Add a test booking</button><button type="button" id="wipe">Clear test bookings</button><p>Sample by Malik El-Bialy, not the restaurant’s own system.</p></footer>
+<div id="toast" role="status"></div>
+<script src="assets/data.js"></script><script src="assets/dash.js"></script></body></html>

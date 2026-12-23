@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mandi World, new Riyadh branch: opening page (sample)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Sample opening page for Mandi World in Riyadh: countdown, table booking and menu.">
+<meta name="theme-color" content="#e3b75f">
+<meta property="og:title" content="Mandi World, new Riyadh branch: opening page (sample)">
+<meta property="og:description" content="Countdown, table booking for opening week, then the menu.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%235e361d' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23e3b75f' d='M0 0h32v9H0z'/%3E%3Cpath fill='%23231008' d='M8 9h16v15q0 5-5 5h-6q-5 0-5-5z'/%3E%3Cellipse cx='16' cy='25' rx='6' ry='3' fill='%23ff7a1a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Zain:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+<div class="note"><p data-t="note"></p><a href="dashboard.html" data-t="team"></a><button type="button" id="mode"></button></div>
+
+<header class="sky">
+  <button type="button" id="lang" data-t="other"></button>
+  <h1 id="h1"></h1>
+  <p id="sub"></p>
+</header>
+<section class="earth" id="earth" aria-label="Opening">
+  <svg class="strata" viewBox="0 0 1400 600" preserveAspectRatio="none" aria-hidden="true"><path fill="#9a6537" d="M0 0H1400V600H0Z"/><path fill="#7d4c29" d="M0 150C300 110 520 200 820 165S1220 115 1400 175V600H0Z"/><path fill="#5e361d" d="M0 330C260 365 480 290 760 330S1180 390 1400 335V600H0Z"/><path fill="#43240f" d="M0 490C300 460 560 530 860 495S1240 465 1400 500V600H0Z"/></svg>
+  <div class="deep">
+    <div class="count" id="count" role="timer"><p><b id="cd"></b><span data-t="d"></span></p><p><b id="ch"></b><span data-t="h"></span></p><p><b id="cm"></b><span data-t="m"></span></p></div>
+    <p class="when" id="when"></p>
+    <a class="btn" href="#book" data-t="book"></a>
+  </div>
+  <svg class="pit" viewBox="0 0 400 540" aria-hidden="true"><defs><radialGradient id="glow"><stop offset="0" stop-color="#ffb04a"/><stop offset=".45" stop-color="#e8551a" stop-opacity=".8"/><stop offset="1" stop-color="#e8551a" stop-opacity="0"/></radialGradient><clipPath id="hole"><path d="M90 72H310V456q0 40-40 40H130q-40 0-40-40Z"/></clipPath></defs>
+    <path fill="#c98f55" d="M66 72H334V462q0 58-58 58H124q-58 0-58-58Z"/><path stroke="#b07a43" stroke-width="3" fill="none" d="M66 150h22M66 236h22M66 322h22M66 408h22M312 192h22M312 278h22M312 364h22M312 450h22"/>
+    <path fill="#231008" d="M90 72H310V456q0 40-40 40H130q-40 0-40-40Z"/>
+    <g clip-path="url(#hole)"><ellipse class="glow" cx="200" cy="470" rx="150" ry="150" fill="url(#glow)"/></g>
+    <path stroke="#9aa0a3" stroke-width="7" stroke-linecap="round" d="M98 104H302"/>
+    <g stroke="#9aa0a3" stroke-width="4" fill="none"><path d="M142 104v18M200 104v14M258 104v18"/></g>
+    <g id="hen"><path fill="#c06a26" d="M142 120c-26 0-34 34-32 58 2 22 14 34 32 34s30-12 32-34c2-24-6-58-32-58Z"/><path fill="#d98a3e" d="M126 140c-8 12-9 32-6 44 6-14 6-30 6-44Z"/><path stroke="#c06a26" stroke-width="15" stroke-linecap="round" d="M126 206l-7 20M158 206l7 20"/><path stroke="#f3e6cc" stroke-width="6" stroke-linecap="round" d="M117 234l-2 9M167 234l2 9"/></g><use href="#hen" x="116"/>
+    <path fill="#8f3f1c" d="M200 116c16 0 26 20 26 48 0 30-10 52-18 60l-2 22h-12l-2-22c-8-8-18-30-18-60 0-28 10-48 26-48Z"/><path fill="#b0592c" d="M188 138c-6 14-8 36-3 54 5-18 5-36 3-54Z"/><path fill="#f3e6cc" d="M194 244h12v16q-6 7-12 0Z"/>
+    <g class="drip" fill="#f0a63a"><path d="M142 262q6 10 0 14-6-4 0-14Z"/><path d="M200 272q6 10 0 14-6-4 0-14Z"/><path d="M258 262q6 10 0 14-6-4 0-14Z"/></g>
+    <path fill="#f6dc93" d="M112 330q88-66 176 0Z"/><path stroke="#fff6da" stroke-width="4" stroke-linecap="round" d="M140 318l9-5M164 306l10-2M190 312l9 3M214 300l10 3M238 312l9-3M178 322l9-3M222 322l10 1M258 322l8 3"/><path stroke="#e2801f" stroke-width="4" stroke-linecap="round" d="M154 316l8-4M202 303l9 1M246 319l9 1"/>
+    <path fill="#80878b" d="M112 334H288L276 414q-2 14-17 14H141q-15 0-17-14Z"/><rect x="102" y="324" width="196" height="15" rx="7.5" fill="#b4babd"/><path fill="#ffffff2e" d="M132 344l8 70h12l-6-70Z"/>
+    <g fill="#3a1709"><path d="M112 470l22-14 24 10-6 20h-34ZM154 476l20-16 28 8 2 18h-40ZM200 474l26-14 24 12-6 14h-42ZM248 472l24-14 18 12-8 16h-32Z"/></g>
+    <g class="ember" fill="#ff7a1a"><path d="M122 474l12-9 12 6-4 9ZM166 480l10-10 16 5-3 9ZM212 480l14-9 13 7-6 7ZM258 478l13-8 9 6-7 8Z"/></g><g class="ember two" fill="#ffc65c"><path d="M130 474l6-4 6 3-3 5ZM174 479l6-5 8 3-3 5ZM222 479l7-5 7 4-4 4ZM264 477l7-5 5 4-4 4Z"/></g>
+    <g class="lid"><path fill="#efe0bd" d="M44 78q12-22 40-18t60-2 62 0 60 0 50 2 40 20q-24 12-52 6t-62 2-62-2-60 2-76-10Z"/><path fill="#767d81" d="M78 62q4-30 122-30t122 30Z"/><path fill="none" stroke="#4d5356" stroke-width="11" stroke-linecap="round" d="M174 32q4-26 26-26t26 26"/></g>
+    <g class="steam" fill="none" stroke="#fff8e6" stroke-width="7" stroke-linecap="round"><path d="M58 56q-16-18 0-34t0-34"/><path d="M344 56q16-18 0-34t0-34"/></g></svg>
+</section>
+
+<main>
+<section class="book" id="book" aria-labelledby="bt">
+  <form id="form" novalidate>
+    <div class="round">
+      <h2 id="bt" data-t="who"></h2><p data-t="whop"></p>
+      <div class="sufra" id="sufra" role="radiogroup" aria-labelledby="bt"></div>
+      <p class="fine" data-t="big"></p>
+    </div>
+    <div class="fields">
+      <fieldset class="seg"><legend data-t="day"></legend><div id="days"></div></fieldset>
+      <fieldset class="seg"><legend data-t="time"></legend><div id="times"></div></fieldset>
+      <fieldset class="seg"><legend data-t="seat"></legend><div><label><input type="radio" name="seat" value="On the floor" checked><span data-t="floor"></span></label><label><input type="radio" name="seat" value="At a table"><span data-t="tbl"></span></label></div></fieldset>
+      <div class="two"><label><span data-t="name"></span><input name="name" autocomplete="name" maxlength="40"></label><label><span data-t="phone"></span><input name="phone" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="05xxxxxxxx" maxlength="16"></label></div>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" data-t="go"></button>
+      <p class="fine" data-t="fine"></p>
+    </div>
+  </form>
+  <div class="done" id="done" role="status" tabindex="-1" hidden><h2 id="dTitle"></h2><p id="dText"></p><div><a class="btn" href="dashboard.html" data-t="team"></a><button type="button" class="btn line" id="again" data-t="again"></button></div></div>
+</section>
+<section class="menu" id="menu" aria-labelledby="mt"><h2 id="mt" data-t="menu"></h2><p id="menup"></p><ul id="dishes"></ul></section>
+</main>
+<footer><p data-t="foot"></p></footer>
+<script src="assets/data.js"></script><script src="assets/site.js"></script>
+</body></html>
