@@ -39,7 +39,7 @@ function save() {
 function sum() {
   const way = form.way.value;
   $('sum').textContent = sar(total());
-  $('fee').textContent = way !== 'Delivery' ? 'No delivery fee' : cart.some(l => l.id === 'pizza') ? 'Free home delivery with pizza' : 'We call you with the delivery fee';
+  $('fee').textContent = way !== 'Delivery' ? 'No delivery fee' : cart.some(l => l.id === 'pizza') ? 'Free delivery with pizza' : 'We call you with the delivery fee';
 }
 $('lines').addEventListener('click', e => {
   const b = e.target.closest('[data-q]'); if (!b) return;

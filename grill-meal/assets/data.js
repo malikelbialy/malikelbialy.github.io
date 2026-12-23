@@ -6,9 +6,9 @@ const plate = ({ photo: [id, rect], oval }) => `https://images.unsplash.com/phot
 const MENU = [
   { id: 'chicken', name: 'Chicken karahi', urdu: 'چکن کڑاہی', text: 'Fresh chicken, with ginger, green chilli and lemon on top.', alt: 'Chicken karahi in its pan, seen from above', photo: ['1708782340793-ec5f2159a689', '0.062,0.119,0.614,0.607'], sizes: [['Half kilo', 22], ['1 kilo', 40]] },
   { id: 'mutton', name: 'Mutton karahi', urdu: 'مٹن کڑاہی', text: 'Pakistani mutton in a thick masala, finished with coriander.', alt: 'Mutton karahi with coriander, seen from above', photo: ['1596797038530-2c107229654b', '0.03,0.165,0.94,0.67'], sizes: [['Half kilo', 40], ['1 kilo', 70]] },
-  { id: 'pizza', name: 'Large pizza', text: 'Order two and pay 50 instead of 60. Home delivery is free with pizza.', alt: 'A whole large pizza with olives and tomato', photo: ['1700760934249-93efbb574d23', '0.022,0.112,0.962,0.836'], sizes: [['1 pizza', 30], ['2 pizzas', 50]] },
+  { id: 'pizza', name: 'Large pizza', text: 'Order two and pay 50 instead of 60. Home delivery is free with pizza.', alt: 'A whole large pizza with olives, peppers and mushrooms, seen from above', photo: ['1604382354936-07c5d9983bd3', '0.281,0.174,0.479,0.704'], sizes: [['1 pizza', 30], ['2 pizzas', 50]] },
   { id: 'broast', name: 'Chicken broast', urdu: 'چکن بروسٹ', text: 'Crisp fried chicken with fries and dip.', alt: 'Fried chicken and fries on a round plate', photo: ['1652957392622-17e7c96f1369', '0.18,0.085,0.6,0.85'], sizes: [['1 broast', 13], ['2 broasts', 25]] },
-  { id: 'fish', name: 'Grilled fish', urdu: 'گرل فش', text: 'Whole fish, spiced and grilled, sold by the kilo.', alt: 'Whole grilled fish with lemon, tomato and onion', oval: true, photo: ['1665401015549-712c0dc5ef85', '0.045,0.125,0.915,0.83'], sizes: [['1 kilo', 30]] }
+  { id: 'fish', name: 'Grilled fish', urdu: 'گرل فش', text: 'Whole fish, spiced and grilled, sold by the kilo.', alt: 'Whole grilled fish with lemon, tomato and onion', oval: true, photo: ['1665401015549-712c0dc5ef85', '0.05,0.125,0.905,0.8'], sizes: [['1 kilo', 30]] }
 ];
 const STAGES = [['new', 'New'], ['fire', 'Cooking'], ['ready', 'Ready'], ['out', 'On the way'], ['done', 'Done']];
 
