@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة المطعم</title><meta name="robots" content="noindex"><meta name="theme-color" content="#2b2d33">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/dash.css"></head><body>
+<header><h1 data-shop>مشويات بيت الشام</h1>
+<nav aria-label="اللوحة"><button type="button" data-tab="orders" aria-pressed="true">الطلبات</button><button type="button" data-tab="stock" aria-pressed="false">المنيو والأسعار</button></nav>
+<button type="button" id="sound" aria-pressed="false">شغّل صوت التنبيه</button></header>
+<dl id="stats"></dl>
+<main><section id="orders" aria-label="الطلبات"></section>
+<section id="stock" hidden><p>أي سعر تغيّره أو صنف توقفه يتغير عند الزبون على طول.</p><div id="rows"></div></section></main>
+<footer><button type="button" id="sample">أضف طلب تجريبي</button><button type="button" id="wipe">امسح الطلبات التجريبية</button></footer>
+<div id="toast" role="status"></div>
+<script src="assets/data.js"></script><script src="assets/dash.js"></script></body></html>

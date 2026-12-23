@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مشويات بيت الشام، اطلب من المنيو</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="منيو مشويات على الفحم. اختر الوزن، وحدد توصيل أو استلام، وتابع طلبك.">
+<meta name="theme-color" content="#2b2d33">
+<meta property="og:title" content="مشويات بيت الشام">
+<meta property="og:description" content="اختر من المنيو، والطلب يوصل للمطبخ على طول.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1200&h=630&q=75&fm=jpg&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23e2b5a0' d='M0 0h32v32H0z'/%3E%3Cpath fill='%232b2d33' d='M0 0h32v7H0zM0 14h32v6H0zM0 27h32v5H0z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#menu">تخطَّ إلى المنيو</a>
+
+<header class="hero">
+  <div class="shot"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600&q=78&auto=format&fit=crop" alt="سفرة مشاوي: أسياخ دجاج ولحم وريش مع باذنجان وفلفل مشوي" fetchpriority="high" width="1600" height="1067"></div>
+  <i class="ablaq" aria-hidden="true"></i>
+  <div class="intro">
+    <h1 data-shop>مشويات بيت الشام</h1>
+    <p>لحم ودجاج على الفحم، بالنفر وبالكيلو.</p>
+    <section class="table" aria-labelledby="tq">
+      <h2 id="tq">كم شخص على السفرة؟</h2>
+      <div class="people"><button type="button" id="less" aria-label="أقل">−</button><output id="n" aria-live="polite">4</output><button type="button" id="more" aria-label="أكثر">+</button></div>
+      <p id="plan" aria-live="polite"></p>
+      <button type="button" class="btn" id="addPlan"></button>
+    </section>
+  </div>
+</header>
+
+<nav class="cats" id="menu" aria-label="أقسام المنيو"></nav>
+<main id="list"></main>
+
+<footer>
+  <i class="ablaq flat" aria-hidden="true"></i>
+  <div class="foot"><p class="mark" data-shop>مشويات بيت الشام</p>
+  <p>نموذج للعرض من مالك البيلي، <a href="https://wa.me/966569300497"><bdi dir="ltr">+966 56 930 0497</bdi></a>. الأصناف والأسعار أمثلة، والصور من Unsplash، والطلبات هنا تجريبية.</p>
+  <a href="dashboard.html" data-keep>لوحة المطعم</a></div>
+</footer>
+
+<button type="button" class="bag" id="bag" hidden><span id="bagN"></span><b>شوف السلة</b><span id="bagT"></span></button>
+
+<dialog id="cart" aria-labelledby="ct"><form id="form" novalidate>
+  <div class="dh"><h2 id="ct">سلتك</h2><button type="button" class="x" data-close aria-label="إغلاق">×</button></div>
+  <ul id="lines"></ul>
+  <fieldset class="seg"><legend>كيف تستلم؟</legend>
+    <label><input type="radio" name="way" value="توصيل" checked><span>توصيل</span></label>
+    <label><input type="radio" name="way" value="استلام"><span>استلام</span></label>
+    <label><input type="radio" name="way" value="داخل المطعم"><span>داخل المطعم</span></label></fieldset>
+  <div class="two">
+    <label>الاسم<input name="name" autocomplete="given-name" maxlength="40"></label>
+    <label>رقم الجوال<input name="phone" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="05xxxxxxxx" maxlength="14"></label></div>
+  <label id="placeBox"><span id="placeL">العنوان</span><input name="place" autocomplete="street-address" maxlength="90"></label>
+  <label>ملاحظة للمطبخ<input name="note" maxlength="140" placeholder="مثلًا: بدون بصل"></label>
+  <fieldset class="seg"><legend>الدفع عند الاستلام</legend>
+    <label><input type="radio" name="pay" value="كاش" checked><span>كاش</span></label>
+    <label><input type="radio" name="pay" value="شبكة"><span>شبكة</span></label></fieldset>
+  <p class="err" id="err" role="alert"></p>
+  <div class="sum"><p id="sum"></p><button class="btn">أرسل الطلب</button></div>
+</form></dialog>
+
+<dialog id="track" aria-labelledby="tt"><div>
+  <div class="dh"><h2 id="tt"></h2><button type="button" class="x" data-close aria-label="إغلاق">×</button></div>
+  <ol id="stages"></ol><p id="trackNote"></p>
+  <a class="btn line" id="wa" target="_blank" rel="noopener">كلّم المطعم على واتساب</a>
+</div></dialog>
+<button type="button" class="mine" id="mine" hidden></button>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/data.js"></script><script src="assets/site.js"></script>
+</body></html>
