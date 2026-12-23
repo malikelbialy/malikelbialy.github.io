@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة الشركة (نموذج)</title><meta name="robots" content="noindex"><meta name="theme-color" content="#262c30">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/dash.css"></head><body>
+<header><h1>لوحة <span data-shop>شركتك</span></h1>
+<nav aria-label="اللوحة"><button type="button" data-tab="works" aria-pressed="true">المشاريع</button><button type="button" data-tab="asks" aria-pressed="false">الطلبات <b id="fresh" hidden></b></button></nav>
+<a href="index.html" data-keep>افتح الموقع</a></header>
+<main>
+<section id="works" aria-label="المشاريع"><dl id="sum"></dl><div id="rows"></div></section>
+<section id="asks" aria-label="الطلبات" hidden></section>
+</main>
+<footer><button type="button" id="reset">رجّع بيانات النموذج</button><p>نموذج من مالك البيلي. الأسماء والأرقام أمثلة.</p></footer>
+<div id="toast" role="status"></div>
+<script src="assets/data.js"></script><script src="assets/dash.js"></script></body></html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تشطيبات وعقارات (نموذج)</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="نموذج موقع لشركة تشطيبات وعقارات: حاسبة تشطيب، حجز معاينة، ومتابعة مراحل الشقة.">
+<meta name="theme-color" content="#1f7a78">
+<meta property="og:title" content="نموذج موقع تشطيبات وعقارات">
+<meta property="og:description" content="احسب تشطيب شقتك، احجز معاينة، وتابع الشغل مرحلة مرحلة.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23b8583f' d='M0 0h32v32H0z'/%3E%3Cpath stroke='%23f0d9cb' stroke-width='2.4' d='M0 11h32M0 21h32M11 0v11M22 11v10M9 21v11'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#quote">تخطَّ لحاسبة التشطيب</a>
+<p class="note"><span>نموذج من مالك البيلي. الأسعار والوحدات والمشاريع هنا أمثلة.</span> <a href="dashboard.html" data-keep>افتح لوحة الشركة</a></p>
+<header class="top"><b><span data-shop>شركتك</span> للتشطيبات والعقارات</b>
+<nav aria-label="أقسام الموقع"><a href="#quote">احسب التشطيب</a><a href="#units">العقارات</a><a href="#track">تابع شقتك</a></nav></header>
+
+<main>
+<section class="hero">
+  <div class="say">
+    <h1>شقتك من الطوب الأحمر لحد المفتاح</h1>
+    <p>اسحب الشريط وشوف الأوضة وهي بتتشطب، واختار لون الحيطة اللي يعجبك.</p>
+    <a class="btn" href="#quote">احسب تشطيب شقتك</a>
+  </div>
+  <div class="show">
+    <div id="room"></div>
+    <div class="ctl">
+      <p class="now" aria-live="polite"><b id="sName"></b> <span id="sNote"></span></p>
+      <input type="range" id="stage" min="0" max="5" value="5" aria-label="مرحلة التشطيب">
+      <div class="paint" id="paint" role="group" aria-label="لون الحيطة"></div>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="quote" aria-labelledby="qt">
+  <form id="calc">
+    <h2 id="qt">تشطيب شقتك هيتكلف كام؟</h2>
+    <label class="area">المساحة <output id="areaN"></output><input type="range" name="area" min="50" max="400" step="5" value="120"></label>
+    <fieldset class="seg"><legend>مستوى التشطيب</legend><div id="levels"></div></fieldset>
+    <fieldset class="seg"><legend>الشقة على إيه دلوقتي؟</legend><div>
+      <label><input type="radio" name="half" value="" checked><span>طوب أحمر</span></label>
+      <label><input type="radio" name="half" value="1"><span>نص تشطيب</span></label></div></fieldset>
+  </form>
+  <div class="bill" aria-live="polite">
+    <p class="big"><b id="total"></b><span id="days"></span></p>
+    <dl id="parts"></dl>
+    <button type="button" class="btn" id="askQuote">اطلب مقايسة على الأرقام دي</button>
+  </div>
+</section>
+
+<section class="units" id="units" aria-labelledby="ut">
+  <h2 id="ut">شقق ومحلات جاهزة للمعاينة</h2>
+  <div class="split"><div id="list"></div><figure id="plan"></figure></div>
+</section>
+
+<section class="track" id="track" aria-labelledby="tt">
+  <div class="find"><h2 id="tt">شقتك وصلت لفين؟</h2>
+    <p>كل عميل ليه رقم. اكتبه وشوف المرحلة والدفعات من غير ما تتصل.</p>
+    <form id="code" novalidate><label for="no">رقم المشروع</label><div><input id="no" inputmode="numeric" maxlength="6" value="104"><button class="btn">اعرض</button></div><p class="err" id="codeErr" role="alert"></p></form></div>
+  <div id="project"></div>
+</section>
+</main>
+
+<footer><p>نموذج من مالك البيلي، <a href="mailto:mr.malikelbialy@gmail.com"><bdi dir="ltr">mr.malikelbialy@gmail.com</bdi></a>. الأسماء والأسعار والوحدات أمثلة بتتغير ببيانات الشركة، والطلبات هنا للتجربة بس.</p></footer>
+
+<dialog id="ask" aria-labelledby="at"><form id="askForm" novalidate>
+  <div class="dh"><h2 id="at"></h2><button type="button" class="x" data-close aria-label="إغلاق">×</button></div>
+  <p id="askOn"></p>
+  <fieldset class="seg" id="dayBox"><legend>اليوم</legend><div id="daysList"></div></fieldset>
+  <label>الاسم<input name="name" autocomplete="name" maxlength="50"></label>
+  <label>رقم الموبايل<input name="phone" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="01xxxxxxxxx" maxlength="17"></label>
+  <p class="err" id="askErr" role="alert"></p>
+  <button class="btn" id="askGo"></button>
+</form></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/data.js"></script><script src="assets/room.js"></script><script src="assets/site.js"></script>
+</body></html>
