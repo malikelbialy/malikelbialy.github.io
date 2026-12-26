@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-name="اوما">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اوما | نموذج موقع</title>
+<meta property="og:title" content="نموذج موقع اوما">
+<meta property="og:description" content="شوف النكهات، عبّي بوكسك، واختر يوم الاستلام.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:url" content="https://malikelbialy.github.io/aoma/">
+<meta property="og:image" content="https://malikelbialy.github.io/aoma/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="كوكيز محشي يُخبز يوم الطلب. اختر النكهات، عبّي بوكسك، واكتب رسالتك بالكريمة على الشوكولاتة.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffb02e">
+<link rel="icon" href="img/filled-s.webp" type="image/webp">
+<link rel="preload" href="fonts/lalezar-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/filled-main.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar" id="bar">
+  <div class="who"><a class="shop" href="#top" data-shop></a><small>نموذج مقترح</small></div>
+  <a class="pill" href="#box" id="pill"><span>بوكسك</span><b id="count">0/6</b></a>
+</header>
+
+<main>
+  <section class="open" id="top">
+    <div class="pin">
+      <h1 class="name" id="name" dir="auto"></h1>
+      <div class="hero" id="hero"></div>
+      <div class="lead" id="lead">
+        <p>كوكيز محشي، يوصلك وهو دافي</p>
+        <a class="btn" href="#box">عبّي بوكسك</a>
+      </div>
+      <div class="choc" id="choc">
+        <div class="melt" id="melt"></div>
+        <div class="say" id="say">
+          <h2>قلها بالشوكولاتة</h2>
+          <div class="board"><div class="pipe" id="pipe"><p class="ice" id="ice"></p></div></div>
+          <div class="write">
+            <label class="sr" for="words">رسالتك على لوح الشوكولاتة</label>
+            <input id="words" type="text" maxlength="34" autocomplete="off" enterkeyhint="done" placeholder="اكتب رسالتك">
+            <div class="creams" id="creams" role="group" aria-label="لون الكريمة"></div>
+            <button class="btn" type="button" id="plaque"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="flavours" id="flavours" aria-label="النكهات">
+    <div class="pin"><nav class="dots" id="dots" aria-label="النكهات"></nav></div>
+  </section>
+
+  <section class="pack" id="box">
+    <div class="pack-top">
+      <h2>عبّي بوكسك</h2>
+      <div class="sizes" id="sizes" role="group" aria-label="حجم البوكس"></div>
+    </div>
+    <div class="bench">
+      <div class="case" id="case">
+        <div class="lid"><p class="lid-in" id="left"></p><p class="lid-out" data-shop dir="auto"></p></div>
+        <div class="tray" id="tray"></div>
+      </div>
+      <div class="order">
+        <ul class="picks" id="picks"></ul>
+        <div class="slab" id="slab" hidden>
+          <div class="slab-face"><p class="ice" id="mini"></p></div>
+          <p>لوح الرسالة<span><b data-plaque></b> ر.س</span></p>
+          <button type="button" id="unslab">شيله</button>
+        </div>
+        <fieldset class="days"><legend>متى يوصل؟</legend><div id="days"></div></fieldset>
+        <div class="pay">
+          <p><strong id="sum">0</strong> ر.س</p>
+          <button type="button" class="btn" id="send">اطلب البوكس</button>
+        </div>
+        <p class="note" id="note" role="status"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <b data-shop dir="auto"></b>
+  <p>نموذج مقترح، مو الموقع الرسمي. الأصناف والأسعار أمثلة، والصور من Unsplash.</p>
+</footer>
+
+<aside class="ping" id="ping" aria-live="polite" hidden></aside>
+<p class="sr" id="live" aria-live="polite"></p>
+<div class="probe" id="probe" aria-hidden="true"></div>
+
+<svg class="sr" aria-hidden="true">
+  <filter id="icing" x="-12%" y="-30%" width="124%" height="170%" color-interpolation-filters="sRGB">
+    <feMorphology in="SourceAlpha" operator="dilate" radius="1.4" result="fat"/>
+    <feGaussianBlur in="fat" stdDeviation="1.6"/><feComponentTransfer result="soft"><feFuncA type="linear" slope="5" intercept="-1.9"/></feComponentTransfer>
+    <feGaussianBlur in="soft" stdDeviation="4.6" result="bump"/>
+    <feDiffuseLighting in="bump" surfaceScale="8" diffuseConstant="1.12" lighting-color="#fff"><feDistantLight azimuth="232" elevation="56"/></feDiffuseLighting>
+    <feComponentTransfer result="warm"><feFuncR type="table" tableValues=".62 .80 .93 1 1"/><feFuncG type="table" tableValues=".40 .62 .82 .95 .985"/><feFuncB type="table" tableValues=".26 .47 .70 .87 .94"/></feComponentTransfer>
+    <feFlood id="cream" flood-color="#ffffff" result="dye"/><feBlend in="warm" in2="dye" mode="multiply" result="dyed"/>
+    <feSpecularLighting in="bump" surfaceScale="7" specularConstant=".75" specularExponent="34" lighting-color="#fff" result="spec"><feDistantLight azimuth="232" elevation="46"/></feSpecularLighting>
+    <feComposite in="dyed" in2="soft" operator="in" result="body"/><feComposite in="spec" in2="soft" operator="in" result="shine"/>
+    <feGaussianBlur in="soft" stdDeviation="2"/><feOffset dx="2" dy="3"/><feColorMatrix values="0 0 0 0 .13  0 0 0 0 .03  0 0 0 0 0  0 0 0 .8 0" result="contact"/>
+    <feGaussianBlur in="soft" stdDeviation="7"/><feOffset dx="7" dy="12"/><feColorMatrix values="0 0 0 0 .12  0 0 0 0 .03  0 0 0 0 0  0 0 0 .6 0" result="cast"/>
+    <feMerge><feMergeNode in="cast"/><feMergeNode in="contact"/><feMergeNode in="body"/><feMergeNode in="shine"/></feMerge>
+  </filter>
+</svg>
+<script src="app.js" type="module"></script>
+</body>
+</html>

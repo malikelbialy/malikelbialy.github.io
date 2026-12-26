@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-name="Otaku Figures">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Otaku Figures | نموذج موقع</title>
+<meta property="og:title" content="نموذج موقع Otaku Figures">
+<meta property="og:description" content="حرّك النور على الفيجر، شوفه بحجمه الحقيقي، واحجزه بعربون.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:url" content="https://malikelbialy.github.io/otaku-figures/">
+<meta property="og:image" content="https://malikelbialy.github.io/otaku-figures/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="حرّك النور على الفيجر، شوفه بحجمه الحقيقي على شاشتك، واحجزه بعربون.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/moon.webp" type="image/webp">
+<link rel="preload" href="img/crest.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar" id="bar">
+  <div class="who"><a class="brand" href="#top" data-shop dir="auto"></a><small>نموذج مقترح</small></div>
+  <a class="mine" href="#cabinet">حجوزاتي <b id="count">0</b></a>
+</header>
+<button class="cord" id="cord" type="button" aria-pressed="false"><i></i><span id="cord-text">اسحب الحبل</span></button>
+
+<main>
+  <section class="open" id="top">
+    <canvas id="hero" aria-hidden="true"></canvas>
+    <h1 class="glow" id="name" dir="auto"></h1>
+    <div class="intro">
+      <p class="big">النور بيدك</p>
+      <p>حرّك إصبعك على الفيجر، أو اسحب الحبل وولّع الغرفة.</p>
+      <a class="btn" href="#cabinet" id="enter">افتح الخزانة</a>
+    </div>
+  </section>
+
+  <section class="cabinet" id="cabinet" aria-label="الخزانة">
+    <div class="pin"><canvas id="case" aria-hidden="true"></canvas><nav class="dots" id="dots" aria-label="الفيجرز"></nav></div>
+  </section>
+
+  <section class="real" id="real">
+    <div class="real-top">
+      <h2>شوفه بحجمه الحقيقي</h2>
+      <p>كذا طوله على شاشتك بالضبط. حط قارورة موية جنب الشاشة وقارن.</p>
+      <div class="tall" id="tall" role="group" aria-label="ارتفاع الفيجر"></div>
+    </div>
+    <div class="mat" id="mat">
+      <img src="img/guard.webp" alt="الحارس الصغير، فيجر ساموراي بدرع أسود وذهبي" id="guard">
+      <div class="scale" id="scale" aria-hidden="true"></div>
+    </div>
+    <details class="fix"><summary>المقاس مو مضبوط على شاشتك؟</summary>
+      <p>حط بطاقة بنكية أو هوية على الشكل، وحرّك المؤشر لين يطابقها.</p>
+      <div class="plate" aria-hidden="true"></div>
+      <label class="sr" for="fit">ضبط المقاس</label><input type="range" id="fit" min="28" max="80" step="0.25">
+    </details>
+  </section>
+
+  <section class="path" id="path">
+    <h2>وين وصل حجزي؟</h2>
+    <ol id="steps"></ol>
+    <p>كل ما تحرّكت القطعة توصلك رسالة، وتشوف مكانها هنا.</p>
+  </section>
+</main>
+
+<footer><b data-shop dir="auto"></b><p>نموذج مقترح، مو الموقع الرسمي. القطع والأسعار أمثلة، والصور من Unsplash.</p></footer>
+<aside class="ping" id="ping" aria-live="polite" hidden></aside>
+<p class="sr" id="live" aria-live="polite"></p>
+<div class="probe" id="probe" aria-hidden="true"></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>
