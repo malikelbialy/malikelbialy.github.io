@@ -92,15 +92,15 @@ function layout() {
 function draw(t) {
   frame = 0; const dt = Math.min(64, t - last || 16); last = t; const y = scrollY, H = innerHeight, k = 1 - Math.exp(-dt / 110), room = lampLevel(t), rest = t - hand.at > 2600 || calm, i1 = wide() ? .33 : .5;
   const top = $('.open'), c0 = cab.offsetTop, run = cab.offsetHeight - H, inHero = y < top.offsetHeight, inCab = y > c0 - H && y < c0 + run + H, a = t / 1000;
-  const walk = { x: W * (i1 + (wide() ? .15 : .3) * Math.sin(a * .8)), y: S * (.36 + .17 * Math.sin(a * 1.23 + 1)) }, goal = rest ? walk : hand, side = W * (wide() ? .54 : 1), deep = wide() ? H : S * .56; torch.x = mix(torch.x, goal.x, k); torch.y = mix(torch.y, goal.y, k);
+  const walk = { x: W * (i1 + (wide() ? .15 : .3) * Math.sin(a * .8)), y: S * (.36 + .17 * Math.sin(a * 1.23 + 1)) }, goal = rest ? walk : hand, side = W * (wide() ? .54 : 1), span = wide() ? Math.min(S, W * .66) : S, deep = wide() ? H : S * .56; torch.x = mix(torch.x, goal.x, k); torch.y = mix(torch.y, goal.y, k);
   if (inHero) {
-    const ty = torch.y + (rest ? 0 : y); hero.draw(HERO.id, wide() ? HERO.wide : HERO.phone, Math.min(torch.x, side), Math.min(ty, deep), .012 + room * .95, 1.5 - room * 1.1, S, wide() ? S * 2 : S * .6);
+    const ty = torch.y + (rest ? 0 : y); hero.draw(HERO.id, wide() ? HERO.wide : HERO.phone, Math.min(torch.x, side), Math.min(ty, deep), .012 + room * .95, 1.5 - room * 1.1, span, wide() ? S * 2 : S * .6);
     const r = $('#name').getBoundingClientRect(); $('#name').style.setProperty('--gx', `${torch.x - r.left}px`); $('#name').style.setProperty('--gy', `${torch.y - r.top}px`);
   }
   if (inCab) {
     const at = clamp((y - c0) / run) * (FIGURES.length - 1), here = Math.round(at), far = Math.abs(at - here), up = 1 - ease(.27, .47, far), near = y < c0 ? clamp((y - c0) / H * 2 + 1) : 1;
     [here, here + 1, here - 1].forEach((n) => FIGURES[n] && shelf.load(FIGURES[n].id)); const f = FIGURES[here], sweep = (at - here) * W * .9;
-    shelf.draw(f.id, wide() ? f.wide : f.phone, Math.min(torch.x, side) + sweep, Math.min(torch.y, deep), (.02 + room * .95) * up * near, (1.6 - room * 1.2) * up * near, S, wide() ? S * 2 : S * .55);
+    shelf.draw(f.id, wide() ? f.wide : f.phone, Math.min(torch.x, side) + sweep, Math.min(torch.y, deep), (.02 + room * .95) * up * near, (1.6 - room * 1.2) * up * near, span, wide() ? S * 2 : S * .55);
     items.forEach(({ node, dot }, n) => { const o = n === here ? up : 0; node.style.opacity = o; node.style.visibility = o < .02 ? 'hidden' : 'visible'; node.style.transform = calm ? '' : `translateY(${(at - n) * -70}px)`; dot.setAttribute('aria-current', n === here); });
   }
   if (!$('#ping').hidden && Math.abs(y - pingAt) > H * .5) $('#ping').hidden = true;
