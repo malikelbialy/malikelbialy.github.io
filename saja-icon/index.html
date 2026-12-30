@@ -3,203 +3,261 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SaJa Icon | لبس كاجوال من طنطا</title>
-<meta name="description" content="SaJa Icon براند لبس كاجوال للبنات من طنطا، بيبيع أونلاين. آخر هودي فاضل بـ 750 جنيه بدل 1100، والطلب بالتليفون.">
-<meta name="theme-color" content="#E7E0D5">
+<title>SaJa Icon | لبس كاجوال للبنات من طنطا</title>
+<meta name="description" content="SaJa Icon براند لبس كاجوال للبنات من طنطا، بيبيع أونلاين. آخر هودي كحلي بـ 750 جنيه بدل 1100، والطلب بمكالمة.">
+<meta name="theme-color" content="#221C19">
 <meta name="robots" content="noindex">
-<meta property="og:title" content="SaJa Icon | لبس كاجوال من طنطا">
-<meta property="og:description" content="آخر هودي فاضل بـ 750 جنيه بدل 1100. اعرفي مقاسك بوزنك واطلبي بمكالمة.">
+<meta property="og:title" content="SaJa Icon | لبس كاجوال للبنات من طنطا">
+<meta property="og:description" content="آخر هودي كحلي بـ 750 جنيه بدل 1100. اطلبيه بمكالمة.">
 <meta property="og:image" content="https://malikelbialy.github.io/saja-icon/img/hoodie-garden.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alyamama:wght@500;800&family=Vazirmatn:wght@400;600;700&family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alyamama:wght@500;800&family=Vazirmatn:wght@400;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&display=swap" rel="stylesheet">
 <style>
 /* Build choices, so the next build avoids them:
-   opening = one piece (the last hoodie) with its price; fonts = Alyamama 800 + Vazirmatn, Bodoni Moda for the Latin wordmark;
-   colours = #E7E0D5 the cream knit in their logo photo, #2A2320 the logo's lettering, #7B4A2C the brown jacket in the logo, #66674F the olive jacket beside it. */
+   opening = full-bleed dark band with the brand's own photo under a moving offer bar (store layout after zbrandsa.com, made livelier);
+   fonts = Alyamama 800 + Vazirmatn, Bodoni Moda for the Latin wordmark and big English lines;
+   colours = #E7E0D5 the cream knit in their logo photo, #221C19 the logo's lettering, #7B4A2C the brown jacket in the logo, #66674F the olive jacket beside it. */
 :root{
-  --ground:#E7E0D5; --ground-2:#DCD3C5; --ink:#2A2320; --ink-soft:#5B524B;
-  --brown:#7B4A2C; --brown-dark:#5E3720; --olive:#66674F; --paper:#F3EEE6;
+  --ground:#E7E0D5; --paper:#F3EEE6; --ink:#221C19; --ink-soft:#5B524B; --night:#221C19;
+  --brown:#7B4A2C; --brown-dark:#5E3720; --olive:#5C5D46; --sand:#D8B79A; --cream-on-dark:#EFE8DD; --muted-on-dark:#C9BFB2;
   --display:"Alyamama","Vazirmatn",sans-serif; --text:"Vazirmatn",sans-serif; --latin:"Bodoni Moda",serif;
-  --edge:clamp(20px,5vw,64px);
+  --edge:clamp(20px,5vw,64px); --wide:1280px;
   font-synthesis:none;
 }
 *,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.75 var(--text)}
 h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.3;text-wrap:balance;margin:0}
 p{margin:0}
-a,button,input,select,textarea{font:inherit}
+a,button{font:inherit}
 img{display:block;max-width:100%}
 bdi[dir=ltr]{white-space:nowrap}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--ink);color:var(--paper);padding:8px 14px;z-index:20}
+.dark :focus-visible{outline-color:var(--cream-on-dark)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--ink);color:var(--paper);padding:8px 14px;z-index:30}
 .skip:focus{top:12px}
 
+/* ---------- moving offer bar ---------- */
+.bar{background:var(--brown-dark);color:var(--cream-on-dark);overflow:hidden;font-size:15px;font-weight:600}
+.bar-track{display:flex;width:max-content;animation:slide 30s linear infinite}
+.bar:hover .bar-track{animation-play-state:paused}
+.bar-track p{display:flex;gap:40px;padding:9px 20px;white-space:nowrap}
+.bar-track span::before{content:"✦";margin-inline-end:40px;color:var(--sand);font-size:12px}
+@keyframes slide{to{transform:translateX(50%)}}
+
 /* ---------- header ---------- */
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px var(--edge);border-bottom:1px solid #2A232022}
-.mark{font-family:var(--latin);font-weight:700;font-size:26px;line-height:1;color:var(--ink);text-decoration:none;display:flex;flex-direction:column;align-items:flex-start;direction:ltr}
-.mark small{font:500 11px/1.4 var(--latin);color:var(--ink-soft);margin-top:4px}
-.call-top{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s,color .2s}
-.call-top:hover{background:var(--ink);color:var(--paper)}
+.top{position:sticky;top:0;z-index:20;background:var(--ground);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px var(--edge);border-bottom:1px solid #221C1918;transition:box-shadow .3s}
+.top.scrolled{box-shadow:0 10px 24px -20px #221C19}
+.mark{font-family:var(--latin);font-weight:700;font-size:25px;line-height:1;color:var(--ink);text-decoration:none;display:flex;flex-direction:column;align-items:flex-start;direction:ltr}
+.mark small{font:500 12px/1.4 var(--latin);color:var(--ink-soft);margin-top:4px}
+.nav{display:flex;gap:28px}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;position:relative;padding:10px 0}
+.nav a::after{content:"";position:absolute;inset-inline:0;bottom:4px;height:2px;background:var(--brown);transform:scaleX(0);transform-origin:right;transition:transform .3s}
+.nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1)}
+.call-top{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;font-size:15px;transition:background .2s}
+.call-top:hover{background:var(--brown-dark)}
 .call-top svg{width:17px;height:17px}
 
-/* ---------- the piece ---------- */
-.piece{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(32px,6vw,80px) var(--edge) clamp(40px,6vw,88px);max-width:1280px;margin-inline:auto}
-.shot{position:relative;margin:0}
-.shot img{width:100%;aspect-ratio:458/227;object-fit:cover;border:10px solid var(--paper);box-shadow:0 30px 60px -30px #2A232055}
-.shot figcaption{font-size:14px;color:var(--ink-soft);margin-top:12px}
-.tag{position:absolute;top:-14px;inset-inline-start:-6px;background:var(--brown);color:#fff;font-weight:700;font-size:15px;padding:6px 14px;transform:rotate(3deg)}
-.piece-text h1{font-size:clamp(34px,5.2vw,58px);margin-bottom:18px}
-.piece-text h1 span{display:block;font-family:var(--text);font-weight:600;font-size:clamp(17px,1.8vw,20px);color:var(--ink-soft);margin-top:10px;line-height:1.6}
-.price{display:flex;align-items:baseline;gap:14px;margin:22px 0 6px}
-.price b{font-family:var(--display);font-size:clamp(40px,5vw,52px);font-weight:800;color:var(--brown-dark);line-height:1}
-.price s{font-size:20px;color:var(--ink-soft)}
-.save{font-size:15px;color:var(--olive);font-weight:600}
-.specs{list-style:none;padding:0;margin:22px 0 28px;border-top:1px solid #2A232026}
-.specs li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #2A232026;font-size:16px}
-.specs li span:first-child{color:var(--ink-soft)}
-.specs li span:last-child{font-weight:600;text-align:end}
-.actions{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;font-weight:700;font-size:17px;text-decoration:none;border:0;cursor:pointer;transition:background .2s,transform .15s}
-.btn:active{transform:translateY(1px)}
-.btn-main{background:var(--ink);color:var(--paper)}
-.btn-main:hover{background:var(--brown-dark)}
-.btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
-.btn-line:hover{background:var(--paper)}
-.btn svg{width:19px;height:19px}
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--night);color:var(--cream-on-dark);min-height:min(84vh,740px);display:grid;place-items:center;isolation:isolate}
+.hero-bg{position:absolute;inset:-60px;background:url(img/hoodie-garden.jpg) center/cover;filter:blur(28px) saturate(.75) brightness(.4);z-index:-2;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.05)}to{transform:scale(1.18) translateX(-30px)}}
+.hero-in{width:100%;max-width:var(--wide);padding:clamp(40px,7vw,90px) var(--edge);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,5vw,70px);align-items:center}
+.hero-word{font-family:var(--latin);font-style:italic;font-weight:500;font-size:clamp(20px,2.4vw,28px);color:var(--sand);direction:ltr;text-align:end;margin-bottom:12px}
+.hero h1{font-size:clamp(38px,5.4vw,66px);line-height:1.2}
+.lead{margin-top:18px;font-size:clamp(17px,1.6vw,19px);color:var(--muted-on-dark);max-width:40ch}
+.hero .actions{margin-top:30px}
+.frame{position:relative;margin:0;justify-self:center;width:min(100%,520px)}
+.frame img{width:100%;aspect-ratio:458/227;object-fit:cover;border:8px solid var(--paper);animation:float 6s ease-in-out infinite}
+.frame::before{content:"";position:absolute;inset:18px -18px 22px 18px;border:1.5px solid #D8B79A80;z-index:-1}
+@keyframes float{50%{transform:translateY(-8px)}}
+.frame figcaption{margin-top:16px;font-size:14px;color:var(--muted-on-dark)}
+.stamp{position:absolute;top:-26px;inset-inline-end:-14px;z-index:2;width:94px;height:94px;border-radius:50%;background:var(--brown);color:#fff;display:grid;place-items:center;text-align:center;font-weight:700;font-size:15px;line-height:1.35;animation:wobble 5s ease-in-out infinite}
+@keyframes wobble{50%{transform:rotate(-10deg) scale(1.05)}}
 
-/* ---------- size by weight ---------- */
-.fit{background:var(--ink);color:var(--paper);--ink-local:var(--paper)}
-.fit :focus-visible{outline-color:var(--paper)}
-.fit-in{max-width:1280px;margin-inline:auto;padding:clamp(48px,7vw,96px) var(--edge);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center}
-.fit h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:14px}
-.fit p{color:#D9D1C6;max-width:42ch}
-.meter{background:#3A312C;padding:clamp(22px,3vw,36px)}
-.meter label{display:block;font-weight:600;margin-bottom:6px}
-.kg{font-family:var(--display);font-size:clamp(54px,8vw,84px);font-weight:800;line-height:1.05;display:flex;align-items:baseline;gap:10px}
-.kg small{font:600 20px/1 var(--text);color:#CFC6BA}
-.scale{position:relative;margin:18px 0 10px;height:44px}
-.band{position:absolute;top:18px;height:8px;background:var(--olive);inset-inline-start:calc((65 - 40) / 70 * 100%);width:calc(15 / 70 * 100%)}
-input[type=range]{position:absolute;inset:0;width:100%;height:44px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer}
-input[type=range]::-webkit-slider-runnable-track{height:8px;background:#5A4F48}
-input[type=range]::-moz-range-track{height:8px;background:#5A4F48}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-11px;background:var(--paper);border:4px solid var(--brown);border-radius:50%}
-input[type=range]::-moz-range-thumb{width:22px;height:22px;background:var(--paper);border:4px solid var(--brown);border-radius:50%}
-.band{z-index:1;pointer-events:none;opacity:.9}
-.ticks{position:relative;height:22px;font-size:14px;color:#BFB5A8;margin-inline:11px}
-.ticks span{position:absolute;top:0;inset-inline-start:calc((var(--v) - 40) / 70 * 100%);transform:translateX(50%)}
-.verdict{max-width:none;margin-top:22px;padding:16px 18px;border-inline-start:4px solid var(--olive);background:#2F2723;min-height:88px;font-size:17px;line-height:1.7}
-.verdict strong{display:block;font-family:var(--display);font-size:22px;margin-bottom:2px}
-.verdict.no{border-color:#B9825F}
-.verdict a{color:var(--paper)}
+/* ---------- buttons ---------- */
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;font-weight:700;font-size:17px;text-decoration:none;border:0;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:color .25s,transform .15s}
+.btn::before{content:"";position:absolute;inset:0;transform:translateX(101%);transition:transform .35s cubic-bezier(.2,.7,.2,1);z-index:-1}
+.btn:hover::before,.btn:focus-visible::before{transform:none}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:19px;height:19px}
+.btn-cream{background:var(--paper);color:var(--ink)}
+.btn-cream::before{background:var(--sand)}
+.btn-ghost{background:transparent;color:var(--cream-on-dark);box-shadow:inset 0 0 0 1.5px var(--cream-on-dark)}
+.btn-ghost::before{background:#ffffff22}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink::before{background:var(--brown-dark)}
+
+/* ---------- the sale piece ---------- */
+.sale{max-width:var(--wide);margin-inline:auto;padding:clamp(56px,8vw,110px) var(--edge)}
+.sale-head{display:flex;justify-content:space-between;align-items:end;gap:8px 20px;margin-bottom:clamp(24px,4vw,44px);flex-wrap:wrap}
+.sale-head h2{font-size:clamp(30px,4vw,48px)}
+.sale-head p{color:var(--ink-soft)}
+.card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);background:var(--paper);border:1px solid #221C1914}
+.card-pic{position:relative;overflow:hidden;margin:0;background:var(--night)}
+.card-pic img{width:100%;height:100%;min-height:260px;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .card-pic img{transform:scale(1.06)}
+.badge{position:absolute;top:16px;inset-inline-start:16px;background:var(--brown);color:#fff;font-weight:700;font-size:14px;padding:5px 12px}
+.badge-off{inset-inline-start:auto;inset-inline-end:16px;background:var(--paper);color:var(--brown-dark)}
+.card-body{padding:clamp(24px,3.4vw,44px);display:flex;flex-direction:column;justify-content:center}
+.card-body h3{font-size:clamp(24px,2.6vw,32px)}
+.what{color:var(--ink-soft);margin-top:6px}
+.price{display:flex;align-items:baseline;gap:14px;margin:22px 0 4px;flex-wrap:wrap}
+.price b{font-family:var(--display);font-size:clamp(40px,4.4vw,52px);font-weight:800;color:var(--brown-dark);line-height:1}
+.price s{font-size:19px;color:var(--ink-soft)}
+.left{display:flex;align-items:center;gap:10px;margin:14px 0 24px;font-weight:600;font-size:15px;color:var(--olive)}
+.left i{width:10px;height:10px;border-radius:50%;background:var(--brown);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #7B4A2C88}70%,100%{box-shadow:0 0 0 10px #7B4A2C00}}
+.card-body .btn{align-self:flex-start}
+
+/* ---------- coming soon ---------- */
+.soon{background:var(--night);color:var(--cream-on-dark);overflow:hidden;padding:clamp(56px,8vw,110px) 0}
+.soon-type{font-family:var(--latin);font-weight:700;font-size:clamp(64px,13vw,190px);line-height:1.05;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px var(--sand);direction:ltr;display:flex;width:max-content;animation:slide-back 40s linear infinite}
+.soon-type span{padding-inline:40px}
+@keyframes slide-back{to{transform:translateX(-50%)}}
+.soon-in{max-width:var(--wide);margin:clamp(28px,4vw,48px) auto 0;padding-inline:var(--edge);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 60px;align-items:end}
+.soon h2{font-size:clamp(28px,3.6vw,44px)}
+.soon p{color:var(--muted-on-dark);margin-top:10px;max-width:46ch}
 
 /* ---------- order ---------- */
-.order{max-width:1280px;margin-inline:auto;padding:clamp(48px,7vw,96px) var(--edge);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
+.order{max-width:var(--wide);margin-inline:auto;padding:clamp(56px,8vw,110px) var(--edge);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
 .order h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:14px}
 .order > div > p{color:var(--ink-soft);max-width:44ch}
 .lines{list-style:none;margin:0;padding:0;counter-reset:n}
-.lines li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid #2A232026}
-.lines li:first-child{border-top:1px solid #2A232026}
-.lines li::before{content:counter(n);font-family:var(--display);font-weight:800;font-size:28px;color:var(--brown);line-height:1.2}
+.lines li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid #221C1926}
+.lines li:first-child{border-top:1px solid #221C1926}
+.lines li::before{content:counter(n);font-family:var(--latin);font-weight:700;font-size:30px;color:var(--brown);line-height:1.1}
 .lines b{display:block;font-size:18px}
 .lines span{color:var(--ink-soft);font-size:16px}
 .lines a{color:var(--brown-dark);font-weight:700}
 
 /* ---------- footer ---------- */
-footer{border-top:1px solid #2A232022;padding:28px var(--edge) 34px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 30px;font-size:15px;color:var(--ink-soft)}
+footer{background:var(--paper);border-top:1px solid #221C1918;padding:30px var(--edge) 34px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 30px;font-size:15px;color:var(--ink-soft)}
 footer a{color:var(--ink);font-weight:600}
-.credit{flex-basis:100%;font-size:14px;color:var(--ink-soft);padding-top:14px;border-top:1px dashed #2A232026}
+.credit{flex-basis:100%;font-size:14px;padding-top:14px;border-top:1px dashed #221C1926}
 
-/* ---------- motion ---------- */
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-.piece-text > *{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
-.piece-text > *:nth-child(2){animation-delay:.08s}
-.piece-text > *:nth-child(3){animation-delay:.14s}
-.piece-text > *:nth-child(4){animation-delay:.2s}
-.piece-text > *:nth-child(5){animation-delay:.26s}
-.piece-text > *:nth-child(6){animation-delay:.32s}
-.shot{animation:rise .9s .1s cubic-bezier(.2,.7,.2,1) both}
-.reveal{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
-.js .reveal:not(.in){opacity:.15;transform:translateY(26px)}
-@media (prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}.js .reveal:not(.in){opacity:1;transform:none}}
+/* ---------- entrance and scroll ---------- */
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero-text > *{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero-text > :nth-child(2){animation-delay:.1s}
+.hero-text > :nth-child(3){animation-delay:.2s}
+.hero-text > :nth-child(4){animation-delay:.3s}
+.frame{animation:rise 1s .15s cubic-bezier(.2,.7,.2,1) both}
+.reveal{transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .reveal:not(.in){opacity:.12;transform:translateY(34px)}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,::before,::after{animation:none!important;transition:none!important}
+  .js .reveal:not(.in){opacity:1;transform:none}
+}
 
 /* ---------- small screens ---------- */
-@media (max-width:860px){
-  .piece,.fit-in,.order{grid-template-columns:1fr}
-  .piece-text{order:2}
-  .shot{order:1}
+@media (max-width:900px){
+  .nav{display:none}
+  .hero-in,.order,.card,.soon-in{grid-template-columns:1fr}
+  .frame{order:-1;width:min(100%,460px);margin-top:14px}
 }
 @media (max-width:520px){
   .mark{font-size:22px}
   .call-top span{display:none}
-  .call-top{padding:0 12px;min-width:44px}
-  .actions .btn{flex:1 1 100%}
+  .call-top{padding:0 13px;min-width:44px}
+  .actions .btn,.card-body .btn,.soon-in .btn{flex:1 1 100%;align-self:stretch}
+  .stamp{width:76px;height:76px;font-size:13px;inset-inline-end:-4px;top:-20px}
+  .hero{min-height:0}
+  .frame::before{inset:12px -8px 22px 8px}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">اتخطي للمحتوى</a>
 
-<header class="top">
+<div class="bar">
+  <div class="bar-track" aria-hidden="true">
+    <p><span>آخر هودي كحلي بـ 750 بدل 1100</span><span>لبس كاجوال للبنات من طنطا</span><span>الطلب بمكالمة على <bdi dir="ltr">01201429868</bdi></span><span>الكولكشن الجاي قرب</span></p>
+    <p><span>آخر هودي كحلي بـ 750 بدل 1100</span><span>لبس كاجوال للبنات من طنطا</span><span>الطلب بمكالمة على <bdi dir="ltr">01201429868</bdi></span><span>الكولكشن الجاي قرب</span></p>
+  </div>
+  <p class="sr">آخر هودي كحلي بـ 750 جنيه بدل 1100، والطلب بمكالمة على 01201429868</p>
+</div>
+
+<header class="top" id="top">
   <a class="mark" href="#main" aria-label="SaJa Icon، أول الصفحة">SAJA ICON<small>Casual Clothes · Tanta</small></a>
+  <nav class="nav" aria-label="أقسام الصفحة">
+    <a href="#sale">تخفيضات</a>
+    <a href="#soon">الجاي</a>
+    <a href="#order">إزاي تطلبي</a>
+  </nav>
   <a class="call-top" href="tel:+201201429868" aria-label="اتصلي للطلب على 01201429868">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
-    <span>للطلب <bdi dir="ltr">01201429868</bdi></span>
+    <span>اتصلي واطلبي</span>
   </a>
 </header>
 
 <main id="main">
-  <section class="piece" aria-labelledby="piece-title">
-    <figure class="shot">
-      <span class="tag">آخر قطعة</span>
-      <img src="img/hoodie-garden.jpg" width="458" height="227" alt="بنت لابسة هودي كحلي بسوستة نص من SaJa Icon وجينز فاتح، واقفة في جنينة فيها نخل وورد">
-      <figcaption>الهودي الكحلي، من صور الصفحة</figcaption>
-    </figure>
-    <div class="piece-text">
-      <h1 id="piece-title">فاضل هودي واحد بس<span>هودي كحلي بسوستة نص، اتعمل للبرد الخفيف ويتلبس مع أي جينز</span></h1>
-      <div class="price"><b>750&nbsp;ج.م</b><s>بدل 1100&nbsp;ج.م</s></div>
-      <p class="save">بتوفري 350 جنيه على القطعة دي</p>
-      <ul class="specs">
-        <li><span>المقاس</span><span>يلبس من 65 لـ 80</span></li>
-        <li><span>اللون</span><span>كحلي</span></li>
-        <li><span>المتاح</span><span>قطعة واحدة</span></li>
-      </ul>
-      <div class="actions">
-        <a class="btn btn-main" href="tel:+201201429868">
+  <section class="hero dark" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-in">
+      <div class="hero-text">
+        <p class="hero-word">Trendy elegant fashion</p>
+        <h1 id="hero-title">لبس كاجوال شيك، من طنطا لدولابك</h1>
+        <p class="lead">SaJa Icon براند أونلاين للبنات. بنعرض القطع الجديدة والتخفيضات هنا وعلى صفحتنا، والطلب بمكالمة.</p>
+        <div class="actions">
+          <a class="btn btn-cream" href="#sale">شوفي آخر قطعة</a>
+          <a class="btn btn-ghost" href="tel:+201201429868">اتصلي واطلبي</a>
+        </div>
+      </div>
+      <figure class="frame">
+        <span class="stamp" aria-hidden="true">آخر<br>قطعة</span>
+        <img src="img/hoodie-garden.jpg" width="458" height="227" alt="بنت لابسة هودي كحلي بسوستة نص من SaJa Icon وجينز فاتح، واقفة في جنينة فيها نخل وورد">
+        <figcaption>الهودي الكحلي، من صور صفحتنا</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="sale" id="sale" aria-labelledby="sale-title">
+    <div class="sale-head reveal">
+      <h2 id="sale-title">فاضل هودي واحد بس</h2>
+      <p>بـ 750 بدل 1100، يعني بتوفري 350 جنيه</p>
+    </div>
+    <article class="card reveal" aria-labelledby="piece-name">
+      <figure class="card-pic">
+        <img src="img/hoodie-garden.jpg" width="458" height="227" alt="" loading="lazy">
+        <span class="badge">آخر قطعة</span>
+        <span class="badge badge-off">-32%</span>
+      </figure>
+      <div class="card-body">
+        <h3 id="piece-name">هودي كحلي بسوستة نص</h3>
+        <p class="what">للبرد الخفيف، ويتلبس مع أي جينز</p>
+        <div class="price"><b>750&nbsp;ج.م</b><s>1100&nbsp;ج.م</s></div>
+        <p class="left"><i aria-hidden="true"></i>قطعة واحدة متاحة</p>
+        <a class="btn btn-ink" href="tel:+201201429868">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
           اتصلي واحجزيها
         </a>
-        <a class="btn btn-line" href="#fit">شوفي يلبسك ولا لأ</a>
       </div>
+    </article>
+  </section>
+
+  <section class="soon dark" id="soon" aria-labelledby="soon-title">
+    <div class="soon-type" aria-hidden="true"><span>Coming soon</span><span>Coming soon</span><span>Coming soon</span><span>Coming soon</span></div>
+    <div class="soon-in reveal">
+      <div>
+        <h2 id="soon-title">الكولكشن الجاي قرب</h2>
+        <p>بننزل القطع على صفحتنا الأول. تابعينا هناك عشان تشوفي الدفعة الجديدة أول ما تنزل.</p>
+      </div>
+      <a class="btn btn-cream" href="https://www.facebook.com/profile.php?id=61584844324468" target="_blank" rel="noopener">تابعينا على فيسبوك</a>
     </div>
   </section>
 
-  <section class="fit" id="fit" aria-labelledby="fit-title">
-    <div class="fit-in">
-      <div class="reveal">
-        <h2 id="fit-title">قوليلنا وزنك، نقولك المقاس</h2>
-        <p>بنكتب المقاسات بالوزن عشان محدش يتلخبط بين S وM. حركي المؤشر على وزنك وهتعرفي على طول الهودي ده هيقعد عليكي ولا تستني القطعة الجاية.</p>
-      </div>
-      <div class="meter reveal">
-        <label for="weight">وزنك بالكيلو</label>
-        <div class="kg" aria-hidden="true"><span id="kgOut">70</span><small>كيلو</small></div>
-        <div class="scale">
-          <span class="band" aria-hidden="true"></span>
-          <input type="range" id="weight" min="40" max="110" step="1" value="70" aria-describedby="verdict" aria-valuetext="70 كيلو">
-        </div>
-        <div class="ticks" aria-hidden="true"><span style="--v:40">40</span><span style="--v:65">65</span><span style="--v:80">80</span><span style="--v:110">110</span></div>
-        <p class="verdict" id="verdict" aria-live="polite"><strong>هيقعد عليكي</strong>الهودي ده معمول من 65 لـ 80، ووزنك جوه المدى. <a href="tel:+201201429868">احجزيه قبل ما يخلص</a></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="order" aria-labelledby="order-title">
+  <section class="order" id="order" aria-labelledby="order-title">
     <div class="reveal">
       <h2 id="order-title">الطلب بمكالمة</h2>
       <p>إحنا براند أونلاين من طنطا، ملناش محل. كل قطعة بتتحجز بالتليفون أو برسالة على صفحتنا، والصفحة شغالة طول اليوم.</p>
     </div>
     <ol class="lines reveal">
-      <li><div><b>اتصلي على <a href="tel:+201201429868"><bdi dir="ltr">01201429868</bdi></a></b><span>قولي اسم القطعة ووزنك</span></div></li>
+      <li><div><b>اتصلي على <a href="tel:+201201429868"><bdi dir="ltr">01201429868</bdi></a></b><span>وقولي اسم القطعة</span></div></li>
       <li><div><b>أو ابعتي رسالة على الصفحة</b><span><a href="https://www.facebook.com/profile.php?id=61584844324468" rel="noopener" target="_blank">SaJa Icon على فيسبوك</a></span></div></li>
       <li><div><b>ونتفق معاكي على الاستلام</b><span>في نفس المكالمة</span></div></li>
     </ol>
@@ -215,29 +273,12 @@ footer a{color:var(--ink);font-weight:600}
 <script>
 document.documentElement.classList.add('js');
 (() => {
-  const io = 'IntersectionObserver' in window ? new IntersectionObserver((es) => {
-    es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.15 }) : null;
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 }) : null;
   document.querySelectorAll('.reveal').forEach((el) => io ? io.observe(el) : el.classList.add('in'));
-
-  const range = document.getElementById('weight');
-  const out = document.getElementById('kgOut');
-  const verdict = document.getElementById('verdict');
-  const MIN = 65, MAX = 80;
-  const call = '<a href="tel:+201201429868">';
-  const show = () => {
-    const kg = Number(range.value);
-    out.textContent = kg;
-    range.setAttribute('aria-valuetext', kg + ' كيلو');
-    const fits = kg >= MIN && kg <= MAX;
-    verdict.classList.toggle('no', !fits);
-    verdict.innerHTML = fits
-      ? '<strong>هيقعد عليكي</strong>الهودي ده معمول من 65 لـ 80، ووزنك جوه المدى. ' + call + 'احجزيه قبل ما يخلص</a>'
-      : kg < MIN
-        ? '<strong>هيطلع واسع عليكي</strong>الهودي ده بيبدأ من 65. لو بتحبي اللبس الأوفر سايز ممكن يعجبك، ' + call + 'كلمينا</a> ونقولك القطعة الجاية.'
-        : '<strong>هيطلع ضيق عليكي</strong>الهودي ده لحد 80. ' + call + 'كلمينا</a> ونقولك إمتى ينزل مقاسك.';
-  };
-  range.addEventListener('input', show);
+  const top = document.getElementById('top');
+  addEventListener('scroll', () => top.classList.toggle('scrolled', scrollY > 40), { passive: true });
 })();
 </script>
 </body>
