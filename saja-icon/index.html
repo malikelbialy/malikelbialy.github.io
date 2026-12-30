@@ -86,8 +86,9 @@ input[type=range]::-moz-range-track{height:8px;background:#5A4F48}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-11px;background:var(--paper);border:4px solid var(--brown);border-radius:50%}
 input[type=range]::-moz-range-thumb{width:22px;height:22px;background:var(--paper);border:4px solid var(--brown);border-radius:50%}
 .band{z-index:1;pointer-events:none;opacity:.9}
-.ticks{display:flex;justify-content:space-between;font-size:14px;color:#BFB5A8}
-.verdict{margin-top:22px;padding:16px 18px;border-inline-start:4px solid var(--olive);background:#2F2723;min-height:88px;font-size:17px;line-height:1.7}
+.ticks{position:relative;height:22px;font-size:14px;color:#BFB5A8;margin-inline:11px}
+.ticks span{position:absolute;top:0;inset-inline-start:calc((var(--v) - 40) / 70 * 100%);transform:translateX(50%)}
+.verdict{max-width:none;margin-top:22px;padding:16px 18px;border-inline-start:4px solid var(--olive);background:#2F2723;min-height:88px;font-size:17px;line-height:1.7}
 .verdict strong{display:block;font-family:var(--display);font-size:22px;margin-bottom:2px}
 .verdict.no{border-color:#B9825F}
 .verdict a{color:var(--paper)}
@@ -186,7 +187,7 @@ footer a{color:var(--ink);font-weight:600}
           <span class="band" aria-hidden="true"></span>
           <input type="range" id="weight" min="40" max="110" step="1" value="70" aria-describedby="verdict" aria-valuetext="70 كيلو">
         </div>
-        <div class="ticks" aria-hidden="true"><span>40</span><span>65</span><span>80</span><span>110</span></div>
+        <div class="ticks" aria-hidden="true"><span style="--v:40">40</span><span style="--v:65">65</span><span style="--v:80">80</span><span style="--v:110">110</span></div>
         <p class="verdict" id="verdict" aria-live="polite"><strong>هيقعد عليكي</strong>الهودي ده معمول من 65 لـ 80، ووزنك جوه المدى. <a href="tel:+201201429868">احجزيه قبل ما يخلص</a></p>
       </div>
     </div>
@@ -200,7 +201,7 @@ footer a{color:var(--ink);font-weight:600}
     <ol class="lines reveal">
       <li><div><b>اتصلي على <a href="tel:+201201429868"><bdi dir="ltr">01201429868</bdi></a></b><span>قولي اسم القطعة ووزنك</span></div></li>
       <li><div><b>أو ابعتي رسالة على الصفحة</b><span><a href="https://www.facebook.com/profile.php?id=61584844324468" rel="noopener" target="_blank">SaJa Icon على فيسبوك</a></span></div></li>
-      <li><div><b>بنأكد معاكي العنوان والميعاد</b><span>وتستلمي القطعة</span></div></li>
+      <li><div><b>ونتفق معاكي على الاستلام</b><span>القطعة بتفضل محجوزة باسمك</span></div></li>
     </ol>
   </section>
 </main>
